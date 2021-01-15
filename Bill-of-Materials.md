@@ -38,7 +38,7 @@ Lithium Ion Battery | 3.7V 2200mAh | 1 | 1781 | [Adafruit](https://www.adafruit.
 OsmoPod | MS5803 and EC | 1 | #### |  | A,B,C
 EC Breakout Board | Main Board | 1 | #### |  | A,B,C
 
-**Acrylic Face Plate*
+**Acrylic Face Plate**
 
 Item Description | Notes | Quantity per 1 SR | Part Number | Dist. Website | In kits 
 ------ | ------ | ------ | ------- | ------ | ------ 
