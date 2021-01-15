@@ -1,24 +1,24 @@
-### [Home](https://github.com/OPEnSLab-OSU/SmartRock/wiki)
+## [Home](https://github.com/OPEnSLab-OSU/SmartRock/wiki)
 
-##### [Bill of Materials](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Bill-of-Materials)
-##### [Kit Assembly Guide](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Kit-Assembly-Guide)
-##### [Operation Guide](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Operation-Guide)
+#### [Bill of Materials](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Bill-of-Materials)
+#### [Kit Assembly Guide](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Kit-Assembly-Guide)
+#### [Operation Guide](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Operation-Guide)
 
-#### Testing
+### Testing
 
-##### [Test Enclosure Seal]()
-##### [Test OsmoPod]()
-##### [Test Electronics Stack]()
+#### [Test Enclosure Seal]()
+#### [Test OsmoPod]()
+#### [Test Electronics Stack]()
 
-#### Calibration
+### Calibration
 
-##### [Calibrate Turbidity]()
-##### [Calibrate OsmoPod]()
+#### [Calibrate Turbidity]()
+#### [Calibrate OsmoPod]()
 
-#### In House Parts
+### In House Parts
 
-##### [EC Breakout Board]()
-##### [OsmoPod]()
-##### [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
+#### [EC Breakout Board]()
+#### [OsmoPod]()
+#### [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
 
-##### [Acrylic Face Plate Assembly]()
+#### [Acrylic Face Plate Assembly]()
