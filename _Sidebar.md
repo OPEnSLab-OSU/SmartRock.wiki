@@ -17,8 +17,8 @@
 
 ## In House Parts
 
-#### [EC Breakout Board]()
-#### [OsmoPod]()
-#### [Hypnos](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos)
+#### [EC Breakout Board](https://github.com/OPEnSLab-OSU/SmartRock/wiki/EC-Breakout-Board)
+#### [OsmoPod](https://github.com/OPEnSLab-OSU/SmartRock/wiki/OsmoPod)
+#### [Hypnos](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Hypnos)
 
 #### [Acrylic Face Plate Assembly]()
