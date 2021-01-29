@@ -1,1 +1,72 @@
-Welcome to the Kit Assembly Guide.
+Welcome to the Kit Assembly Guide. Before you start assembling, open your lithium battery and get it on the charger. It will take a couple of hours to get it charged for the first time. Assembling the kit will take roughly one hour to complete from start to finish. You may want a mat or surface cover when gluing during assembly.
+
+**Kit Contents**
+
+Item Description | Notes | Quantity | Part Number 
+------ | ------ | ------ | -------
+
+
+More information about parts and where to source them can be found in the [Bill of Materials](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Bill-of-Materials).
+
+### Sled Assembly
+
+**Materials**
+
+* Rail_Inside
+* Sled_Base
+* Electronics_Mount
+* Turbidity_Mount
+* Battery_Mount
+* 8mm M3 Screws (2x)
+* 10mm M3 Screws (4x)
+* M3 Nuts (10x)
+* Turbidity Breakout Board
+* EC Breakout Board
+* 3-pin JST Cable *(Male to Male)*
+
+Additional Materials
+
+* Super Glue
+
+**Sled Assembly Procedure**
+
+1. Find the top and bottom of the sled *(Large cutout on the right)* and align the rail with its indicator on the bottom of the sled. 
+
+2. Apply super glue to the top of the rail and using the indicator and bottom face apply pressure and hold the rail aligned until the glue is set.
+
+1. To start assembling the sled, populate the Turbidity and EC Breakout Mounts with 10mm M3 screws and capture them with nuts.
+
+2. Add the turbidity breakout board to the Turbidity_Mount and the EC breakout board to the Electronics_Mount on their stand-offs and capture them with another nut.
+
+3. Matching the tabs and corresponding slots, attach the Electronics_Mount and the Battery_Mount together fitting the velcro into the provided channel.
+
+3. Slip the Turbidity_Mount onto the Battery_Mount and slide back to connect onto the remaining tabs on the Electronics_Mount.
+
+4. Drop the assembly onto the sled in the corresponding tabs and mount with the two 8mm M3 screws captured with nuts on the underside of the Sled_Base.
+
+5. Plug-in the 3-pin JST cable to the EC Breakout Board and twist the cable to wind it once then plug the other end into the Turbidity Breakout Board. 
+
+### Enclosure Assembly
+
+**Materials**
+
+* PVC Enclosure *(Assuming it is fully assembled and cemented in place)*
+* Rail_Outside
+
+Additional Materials
+
+* Super Glue
+
+**Enclosure Assembly Procedure**
+
+1. Remove the cap on the PVC enclosure to get easy access to the inside lip of the housing. 
+
+2. Identify the lip that is the end of the pipe and the start of the union fitting and find a clean spot to attach the rail to.
+
+3. Use the Rail_Outside to do a test fit, if it the location looks good apply super glue to the curved bottom of the Rail_Outside *(be careful not to apply it to the retaining clip)*
+
+4. Align the front edge of the Rail_Outside, the open side, with the front edge of the pipe and apply pressure until the super glue has set. *(Try and make it as straight as possible to make sliding the electronics as easy as possible.)*
+
+5. Once the super glue has set use the sled to check that it is straight enough to go all the way in. The front edge of the two rails should be flush.
+
+If you are interested in building the in "house parts" you can visit the In-House Parts section of the wiki to find their assembly guides.
