@@ -1,4 +1,7 @@
-# Smart Rock | [Updates](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/smart-rock-updates) | [Github](https://github.com/OPEnSLab-OSU/SmartRock)
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/22950096/106803380-03dd9180-6619-11eb-9fe8-4dbe40daf72f.png" alt="logo" height="150"></a>
+<p>
+
 Project Leads: **Alicia Veach**, **Martin Escoto**, and **Colin Hale-Brown**
 
 Interest in the project? Email us at: halebroc@oregonstate.edu
@@ -8,7 +11,8 @@ Current hydrological modelling is missing data from small and seasonal streams. 
 
 Smart Rock aims to create a low-cost device to monitor remote streams through citizen science. The device could be used as a learning tool for students, teachers, and other citizen scientists. Deploying Smart Rock in streams will allow for more accurate data collection of small and seasonal streams.
 
-![Cover](https://user-images.githubusercontent.com/22950096/103161041-477aeb00-4791-11eb-861f-7c8f8370842b.jpg)<!--- 98612647-70125880-22a9-11eb-8660-03565f0426d8.png -->
+![Cover](https://user-images.githubusercontent.com/22950096/106802651-160b0000-6618-11eb-814b-6e9be7e951d1.jpg)
+<!--- https://user-images.githubusercontent.com/22950096/106802651-160b0000-6618-11eb-814b-6e9be7e951d1.jpg, https://user-images.githubusercontent.com/22950096/103161041-477aeb00-4791-11eb-861f-7c8f8370842b.jpg, 98612647-70125880-22a9-11eb-8660-03565f0426d8.png -->
 
 ## Description
 
