@@ -1,4 +1,4 @@
-This bill of materials is the complete bill of materials for the different kit types. For info about the materials and assembly of in house parts please visit their corresponding pages.
+This is the complete bill of materials for the different kit types. For info about the materials and assembly of "in house" parts please visit their corresponding wiki pages.
 
 Kits | Type
 ---- | ----
@@ -7,6 +7,8 @@ B | To be Assembled
 C | In house parts only
 
 **Mechanical**
+
+_For laser cut parts, the links provided are for raw material used. Not the part itself._
 
 Item Description | Notes | Quantity per 1 SR | Part Number | Dist. Website | In kits 
 ------ | ------ | ------ | ------- | ------ | ------ 
