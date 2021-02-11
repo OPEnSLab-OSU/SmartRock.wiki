@@ -30,6 +30,8 @@ Please read through the entire assembly guide before you begin.
 
 4. Flip the board over and solder the two surface mount resistors (R1 & R2) and one surface mount capacitor (C1) to the corresponding pads.
 
+![Solder R1, R2, C1](https://github.com/OPEnSLab-OSU/SmartRock/blob/master/Previous%20Revisions/media/OsmoPod_Components.gif)
+
 5. Take 3 long male headers and pull out the center header using pliers. Using a measuring device pull the two remaining headers so (_)mm of the header is exposed from one side and the two headers are even. Install the headers on to the board in the GND and EC holes from the bottom of the board.
 
 6. Solder the headers in place making sure they are flush with the PCB, then tin the inside posts to connect the JST wires. 
