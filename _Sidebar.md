@@ -6,7 +6,7 @@
 
 ## Testing
 
-#### [Test Enclosure Seal]()
+#### [Test Enclosure Seal](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Test-Enclosure-Seal)
 #### [Test OsmoPod]()
 #### [Test Electronics Stack]()
 
