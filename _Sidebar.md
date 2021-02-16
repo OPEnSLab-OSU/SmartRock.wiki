@@ -22,3 +22,7 @@
 #### [Hypnos](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Hypnos)
 
 #### [Acrylic Face Plate Assembly](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Acrylic-Faceplate-Assembly-Guide)
+
+## Validation
+
+#### [Turbidity Cover](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Turbidity-Cover-Validation)
