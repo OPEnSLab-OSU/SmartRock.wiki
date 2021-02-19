@@ -31,7 +31,9 @@ Additional Materials
 
 1. Find the top and bottom of the sled *(Large cutout on the right)* and align the rail with its indicator on the bottom of the sled. 
 
-2. Apply super glue to the top of the rail and using the indicator and bottom face apply pressure and hold the rail aligned until the glue is set.
+2. Apply super glue to the top of the rail and use the tip of the super glue bottle to spread the glue. Using the indicator and bottom face apply pressure and hold the rail aligned until the glue is set.
+
+![Turbidity_SledAssembly](https://github.com/OPEnSLab-OSU/SmartRock/blob/master/Previous%20Revisions/media/Sled_RailAssembly.gif)
 
 1. To start assembling the sled, populate the Turbidity and EC Breakout Mounts with 10mm M3 screws and capture them with nuts.
 
