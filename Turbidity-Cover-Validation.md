@@ -10,7 +10,7 @@ To verify the effectiveness of the cover at this it will undergo a mechanical re
 The Turbidity cover is meant to use the sides of the sensor as a guide to hold it in position as it covers the top and sides completely. It is not meant to touch the top of the turbidity sensor, leaving a small gap between the cover and the sensor. The base of the turbidity cover has a flange which sits against the acrylic face plate transferring any force pushing on the turbidity cover into the acrylic face plate. This prevents the sensor from getting pushed into the Smart Rock flooding the unit. 
 
 ###### _With a Cover The sensor cannot be pushed in._
-![TurbidityCover_Cross](https://user-images.githubusercontent.com/22950096/108477272-da8f4900-7247-11eb-9908-2fe684f74ef6.PNG)
+![TurbidityCover_Cross](https://user-images.githubusercontent.com/22950096/108557339-4a83ea80-72ad-11eb-8754-9f37d8a39b05.PNG)
 
 ###### _Without a cover the sensor can cave in flooding the Smart Rock._
 ![Tubridity_Exposed](https://user-images.githubusercontent.com/22950096/108476435-e0d0f580-7246-11eb-874d-153b7a906bdd.gif)
