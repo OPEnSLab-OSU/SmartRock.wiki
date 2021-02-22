@@ -20,9 +20,9 @@ Long Male Headers | EC probes for sensing. | 1 | 400 | [Adafruit](https://www.ad
 
 Please read through the entire assembly guide before you begin.
 
-2. Align the MS5803 with the indicator pin on the bottom of the sensor with the indicator trace on the PCB. Use a clamp (I use a small binder clip) to hold the sensor in place.
+1. Align the MS5803 with the indicator pin on the bottom of the sensor with the indicator trace on the PCB. Use a clamp (I use a small binder clip) to hold the sensor in place.
 
-3. With the board in a vise and the sensor clamped in place, solder the sensor to the board. Use the exposed contacts on the side to ensure a solid connection.
+2. With the board in a vise and the sensor clamped in place, solder the sensor to the board. Use the exposed contacts on the side to ensure a solid connection.
 
 3. Visually inspect the soldering points for a bad connection then test for shorts under the sensor using the continuity setting on a multi meter. The image below shows the circuit. If any of the pins are connected under the sensor or solder has bridged between traces add rosin and re-flow the solder to un-bridge those connections.
 
