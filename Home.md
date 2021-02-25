@@ -6,7 +6,7 @@ Project Leads: **Alicia Veach**, **Martin Escoto**, and **Colin Hale-Brown**
 
 Interest in the project? Email us at: halebroc@oregonstate.edu
 
-We are taking pre-orders for the V3 Smart Rock at the form [HERE](https://forms.gle/heTsUhmxyKFWzNU9A).
+**We are taking pre-orders for the V3 Smart Rock at the form [HERE](https://forms.gle/heTsUhmxyKFWzNU9A).**
 
 ## Overview
 Current hydrological modelling is missing data from small and seasonal streams. Data collection on these streams is sparse with measurements, if any data is taken at all. Small streams are often ignored in hydrological modelling by entities that generate public data of water resources. The ecological health of habitats for fish depends on the flow of these small streams during different seasons. monitoring can be expensive and exclusive to organizations that can afford to do so. Current barriers prevent current hydrological modeling being informed by small and seasonal streams. 
