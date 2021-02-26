@@ -21,6 +21,14 @@ The setup for this test consists of two identical Smart Rocks, the only differen
 
 There should be a fluctuation in the sensors reading when the light is turned on and off. The raw data should see an increase with the light on and a decrease with the light off. This is meant to simulate how sunlight affects the sensors readings from one day to another. This will increase the accuracy of the sensor and consistency of the readings.
 
+![Turbidity_Light](https://user-images.githubusercontent.com/22950096/109357550-3acd4e80-7837-11eb-8f6d-e8e6bf0d6e7c.png)
+
+![Turbidity_Up](https://user-images.githubusercontent.com/22950096/109357870-c3e48580-7837-11eb-8eca-043cd980ed14.png)
+
+<!--
+
 ![Turbidity_Side](https://user-images.githubusercontent.com/22950096/108502963-7c269280-7268-11eb-88b0-6957515014e3.png)
+
+--!>
 
 The turbidity cover can be applied to previous versions of the Smart Rock to improve their measurements and protect them from leaks and damage aswell. 
