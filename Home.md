@@ -2,9 +2,11 @@
     <img src="https://user-images.githubusercontent.com/22950096/106803380-03dd9180-6619-11eb-9fe8-4dbe40daf72f.png" alt="logo" height="150"></a>
 <p>
 
-Project Leads: **Alicia Veach**, **Martin Escoto**, and **Colin Hale-Brown**
+Project Leads: **Colin Hale-Brown** and **Martin Escoto**
 
 Interest in the project? Email us at: halebroc@oregonstate.edu
+
+_To return to the OPEnS Lab wiki click [HERE](https://github.com/OPEnSLab-OSU/SmartRock)._
 
 **We are taking pre-orders for the V3 Smart Rock at the form [HERE](https://forms.gle/heTsUhmxyKFWzNU9A).**
 
