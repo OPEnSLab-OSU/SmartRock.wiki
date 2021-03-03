@@ -27,4 +27,4 @@
 
 #### [Turbidity Cover](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Turbidity-Cover-Validation)
 #### [EC Sensor](https://github.com/OPEnSLab-OSU/SmartRock/wiki/EC-Validation)
-#### [MS5803 Sensor]()
+#### [MS5803 Sensor](https://github.com/OPEnSLab-OSU/SmartRock/wiki/MS5803-Validation)
