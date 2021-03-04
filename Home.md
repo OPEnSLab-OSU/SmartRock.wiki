@@ -13,14 +13,22 @@ _To return to the OPEnS Lab wiki click [HERE](https://github.com/OPEnSLab-OSU/Sm
 ## Overview
 Current hydrological modelling is missing data from small and seasonal streams. Data collection on these streams is sparse with measurements, if any data is taken at all. Small streams are often ignored in hydrological modelling by entities that generate public data of water resources. The ecological health of habitats for fish depends on the flow of these small streams during different seasons. monitoring can be expensive and exclusive to organizations that can afford to do so. Current barriers prevent current hydrological modeling being informed by small and seasonal streams. 
 
-Smart Rock aims to create a low-cost device to monitor remote streams through citizen science. The device could be used as a learning tool for students, teachers, and other citizen scientists. Deploying Smart Rock in streams will allow for more accurate data collection of small and seasonal streams.
+Smart Rock aims to create a low-cost device to monitor remote streams through the ideals and goals of citizen science. The device could be used as a learning tool for students, teachers, and other citizen scientists. Deploying Smart Rock in streams will allow for more accurate data collection of small and seasonal streams.
 
 ![Cover](https://user-images.githubusercontent.com/22950096/106802651-160b0000-6618-11eb-814b-6e9be7e951d1.jpg)
 <!--- https://user-images.githubusercontent.com/22950096/106802651-160b0000-6618-11eb-814b-6e9be7e951d1.jpg, https://user-images.githubusercontent.com/22950096/103161041-477aeb00-4791-11eb-861f-7c8f8370842b.jpg, 98612647-70125880-22a9-11eb-8660-03565f0426d8.png -->
 
 ## Description
 
-The Smart Rock is a submersible sensor suite that monitors water depth, temperature, turbidity, and salinity (EC) of a small stream over time and designed to be built by anyone with or without extensive experience in electronics. Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement that increases accuracy to less than 5 parts per million. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes. The device currently costs ~ $200 with these specifications and custom parts and takes about 10 hours to assemble and program.
+The Smart Rock is a submersible sensor suite that monitors water depth, temperature, turbidity, and salinity (EC) of a small stream over time and designed to be built by anyone with or without extensive experience in electronics.<!-- Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement that increases accuracy to less than 5 parts per million. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes.--> The device currently costs ~ $200 with these specifications and custom parts and takes about 10 hours to assemble and program.
+
+| Specification  | Metric | Value| SR Version | Date |
+| ------------- | ------------- | ------------- | ------------- | -------------
+| Battery life	| Months  | In Testing | 3 |
+| Electrical conductivity | µs | In Testing | 3 |
+| MS5803 Pressure | mbar | In Testing | 3 |
+| MS5803 Temperature | °C | In Testing | 3 | 
+| Turbidity | JTU | In Testing | 3 |
 
 ### Device Components Info
 
