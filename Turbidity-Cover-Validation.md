@@ -16,20 +16,29 @@ The Turbidity cover is meant to use the sides of the sensor as a guide to hold i
 ###### _Figure 2. Turbidity Sensor without cover_
 ![Tubridity_Exposed](https://user-images.githubusercontent.com/22950096/108476435-e0d0f580-7246-11eb-874d-153b7a906bdd.gif)
 
-**Stray Light Blocking Test**
+**Turbidity Cover Validation**
 
-The setup for this test consists of two identical Smart Rocks, the only difference being one Smart Rock has a turbidity cover and the other is left uncovered. The two Smart Rocks will be placed in identical orientation in a tub of water in a dark room. A light on a timer will be mounted above and turned on and off ever 20 minutes for two hours. The Smart Rock units will collect data every 2 seconds which is time stamped and will be synced after each experiment. This experiment is run in three different configuration. Oriented with the Smart Rock mounted facing up, facing down, and laying on its side. Most Smart Rock deployments have the Smart Rock in some up/ down configuration however it is possible to mount it on its side.
+For the turbidity cover to pass the validation it must block stray light from influencing the sensor without interfering with the sensors abilities to collect data. First the sensor will be tested to see what wavelengths of light it is actually reading so when I preform my tests I know that my light source will have a measurable impact on the sensor. Then I will run tests to ensure that the cover actually blocks stray light from interfering with the sensor. After it's confirmed to block light it will be tested to see how it affects the sensors ability to collect data. All the following data is the raw analog values that the sensor stores. Because of this when light interferes with the sensor an increase in analog output should occur. This is because the sensor is made of a LED and a diode, the value recorded is the amount of light that can pass across the gap between the emitter and receiver. This translates to cleaner water lets more light pass, resulting in a higher value. 
 
-There should be a fluctuation in the sensors reading when the light is turned on and off. The raw data should see an increase with the light on and a decrease with the light off. This is meant to simulate how sunlight affects the sensors readings from one day to another. This will increase the accuracy of the sensor and consistency of the readings.
+For the first test different light sources were shine into the sensor directly. This tells us what frequencies of light actually are being measured by the sensors receiver by how large of a jump they cause. As seen in figure 3 the light on the blue end of the spectrum going into the ultra-violet had the largest response while the infrared was barely picked up. 
 
-![Turbidity_Light](https://user-images.githubusercontent.com/22950096/109357550-3acd4e80-7837-11eb-8f6d-e8e6bf0d6e7c.png)
+###### _Figure 3. How effective different sources of light influence the sensors readings._
+![Turbidity_Light_Influence](https://user-images.githubusercontent.com/22950096/110067298-4d102680-7d28-11eb-9776-537bdf072c92.png)
 
-![Turbidity_Up](https://user-images.githubusercontent.com/22950096/109357870-c3e48580-7837-11eb-8eca-043cd980ed14.png)
+Moving forward the white LED is used for testing because it is the best balance of influencing the sensor and not too many high energy particles for safety during tests. This next test the Smart Rock took a measurement every second while the light was turned on and off every ten minutes. Half way through the test the turbidity cover was added and the intervals continued on and off every ten minutes. 
+
+###### _Figure 4. Before and after having the cover on the sensor with stray light._
+![Turbidity_Cover_Blocking](https://user-images.githubusercontent.com/22950096/110067294-4bdef980-7d28-11eb-8f09-c9f8021e5284.png)
+
+This shows that the turbidity cover does effectively lower the stray light interfering with the sensor. The light interference on the sensor is reduced by %80 by adding the turbidity cover as seen in figure 4. The cover definitely blocks interfering light and to test if it will interfere with the sensors measurements I filled a tub with filtered water. I also measured 500mL of warm filtered water into a glass and mixed it with two Nescafe Taster's Choice instant coffee packets, each meant for 8oz. Stirring until the instant coffee was dissolved and then let to sit for 5 minutes before being stirred again to ensure all the crystals had fully dissolved. 100mL of instant coffee was added at a time and sat until it had completely dispersed into the tub evenly. Then another 100mL was added until there was no more. This was done for the Smart Rock with and without a turbidity cover cleaning everything thoroughly between tests.
+
+###### _Figure 5. Turbidity reading with and without the cover._
+![Turbidity_Cover_Interference](https://user-images.githubusercontent.com/22950096/110067296-4c779000-7d28-11eb-9367-8f0650f81f99.png)
+
+The raw data was adjusted to align the start times of the two trials to make comparing easier. When the instant coffee is initially added both variations spike to roughly the same value however the sensor without a cover has a harder following the steady increase in turbidity. At the end of both trials the sensors are taken out of the coffee tub, washed to remove any coffee from the outside, then put into another tub of clean water to get another base line. While the sensor with a cover returns to roughly the same initial value the sensor without a cover struggles to recover to its initial value. I think this may have been due to some other factor as I would expect the sensor to increase more than it did even though it did become stable. 
 
 <!--
-
 ![Turbidity_Side](https://user-images.githubusercontent.com/22950096/108502963-7c269280-7268-11eb-88b0-6957515014e3.png)
-
 --!>
 
-The turbidity cover can be applied to previous versions of the Smart Rock to improve their measurements and protect them from leaks and damage aswell. 
+To conclude the turbidity cover succeeds at its goal both mechanically protecting the sensor and blocking stray light from interfering with its readings. The cover is validated to be implemented on the Smart Rock. The turbidity cover can also be applied to previous versions of the Smart Rock to improve their measurements and protect them from leaks and damage as well.
