@@ -1,5 +1,13 @@
 Welcome to the Kit Assembly Guide. Before you start assembling, open your lithium battery and get it on the charger. It will take a couple of hours to get it charged for the first time. Assembling the kit will take roughly one hour to complete from start to finish. You may want a mat or surface cover when gluing during assembly.
 
+### Kit Contents
+
+-[ ] 
+-[ ] 
+-[ ] 
+-[ ] 
+-[ ] 
+
 More information about parts and where to source them can be found in the [Bill of Materials](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Bill-of-Materials).
 
 ### Electronics Prep
