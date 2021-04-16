@@ -2,11 +2,39 @@ Welcome to the Kit Assembly Guide. Before you start assembling, open your lithiu
 
 ### Kit Contents
 
--[ ] 
--[ ] 
--[ ] 
--[ ] 
--[ ] 
+Hardware
+- [ ] PVC Enclosure
+- [ ] M3 Nut (10x)
+- [ ] 8mm M3 Screw (2x)
+- [ ] 10mm M3 Screw (4x)
+- [ ] 3" Velcro Cable Tie
+
+Laser cut parts
+- [ ] Sled_Base
+- [ ] Electronics_Mount
+- [ ] Turbidity_Mount
+
+3D Printed Parts
+- [ ] Battery_Mount
+- [ ] Rail_Inside
+- [ ] Rail_Outside
+
+Electronics
+- [ ] Feather M0
+- [ ] Hypnos
+- [ ] EC Breakout Board
+- [ ] 16GB Micro-SD Card
+- [ ] Micro-SD Card to SD Card Adapter
+- [ ] 3.3V 2200mAh Li-Po Battery
+- [ ] Coin Cell Battery
+- [ ] Li-Po Battery Charger
+- [ ] Acrylic Faceplate
+
+Additional Items
+- [ ] Descant Packet (5x)
+- [ ] Super Glue
+
+
 
 More information about parts and where to source them can be found in the [Bill of Materials](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Bill-of-Materials).
 
