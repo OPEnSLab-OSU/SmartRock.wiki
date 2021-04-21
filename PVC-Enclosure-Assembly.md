@@ -7,13 +7,15 @@ Item Description | Notes | Quantity per 1 SR | Part Number | Dist. Website
 PVC Pipe (length in inches) | 2.5" pipe diameter | 4.125 | 5AFJ8 | [Grainger](https://www.grainger.com/product/GRAINGER-APPROVED-Pipe-5AFJ8?)
 PVC Union Fitting | Only part of the fitting is used, cemented onto pipe | 1 | 457-025 | [SupplyHouse](https://www.supplyhouse.com/Spears-457-025-2-1-2-PVC-Sch-40-Socket-Union-w-Buna-N-O-ring)
 PVC Cap Fitting | Cemented onto pipe | 1 | 447-025 | [SupplyHouse](https://www.supplyhouse.com/Spears-447-025-2-1-2-PVC-Schedule-40-Cap)
-PVC Primer | | | |
-PVC Welding Glue | | | |
 
 **Additional Materials**
 
+- [ ] PVC Primer
+- [ ] PVC Welding Glue
 - [ ] Paper Towels
 - [ ] Sand Paper
+
+More information about parts and where to source them can be found in the [Bill of Materials](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Bill-of-Materials).
 
 ** Safety **
 Please complete all PVC Enclosure Assembly in a well ventilated area. The glue used to weld the PVC gives off strong fumes. Please refer to the glue, and primer, MDS and instructions for specific safety procedure and information regarding use and storage.
