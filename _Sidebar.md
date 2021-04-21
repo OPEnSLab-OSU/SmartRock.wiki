@@ -22,7 +22,7 @@
 #### [Hypnos](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Hypnos)
 
 #### [Acrylic Face Plate Assembly](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Acrylic-Faceplate-Assembly-Guide)
-#### [PVC Enclosure]()
+#### [PVC Enclosure](https://github.com/OPEnSLab-OSU/SmartRock/wiki/PVC-Enclosure-Assembly)
 
 ## Validation
 
