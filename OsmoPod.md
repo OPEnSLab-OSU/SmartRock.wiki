@@ -14,7 +14,7 @@ MS5803 Sensor | Pressure and temperature sensor. | 1 | MS580302BA01-00 | [Digi-k
 Long Male Headers | EC probes for sensing. | 1 | 400 | [Adafruit](https://www.adafruit.com/product/400)
 2-pin Male JST | EC probe wires. | 1 | B07449V33P | [Amazon](https://www.amazon.com/Shappy-Pieces-Connector-Silicone-Female/dp/B07449V33P/)
 4-pin Male JST | I2C wires for MS5803. | 1 | 4330130986 | [Amazon](https://www.amazon.com/2-0MM-Female-Single-Connector-Wires/dp/B0732MMD7K)
-1/4" Heat Shrink | about 1/2" long | 1 |  |
+3/8" Heat Shrink | about 1/2" long | 1 |  |
 
 ### OsmoPod Assembly Guide
 
