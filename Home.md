@@ -20,7 +20,7 @@ Smart Rock aims to create a low-cost device to monitor remote streams through th
 
 ## Description
 
-The Smart Rock is a submersible sensor suite that monitors water depth, temperature, turbidity, and salinity (EC) of a small stream over time and designed to be built by anyone with or without extensive experience in electronics.<!-- Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement that increases accuracy to less than 5 parts per million. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes.--> The device currently costs ~ $200 with these specifications and custom parts and takes about 10 hours to assemble and program.
+The Smart Rock is a submersible sensor suite that monitors water depth, temperature, turbidity, and salinity (EC) of a small stream over time and designed to be built by anyone with or without extensive experience in electronics.<!-- Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement that increases accuracy to less than 5 parts per million. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes.--> The device currently costs ~ $250 with these specifications and custom parts and takes about 10 hours to assemble and program.
 
 | Specification  | Metric | Value| SR Version | Date |
 | ------------- | ------------- | ------------- | ------------- | -------------
@@ -97,7 +97,7 @@ The **outer case** is made of a piece of PVC with an union fitting at one end an
 ![IMG_20190507_130956](https://user-images.githubusercontent.com/22950096/98614002-5d4d5300-22ac-11eb-9148-3ed21c823566.jpg)
 _*Note that the image above does not include full electronics or official electronics layout._
 
-The **internal structure** is made up of a 3D printed rail and an acrylic platform. One section of the rail is glued to the inside of the PVC, the other section is glued to a length of acrylic. The electronics are then mounted using velcro to this acrylic and slide into the case using the rail system. Using the rail and acrylic slide makes it easy to remove/access the electronics and holds everything in place. The electronics stack up on the slide allowing for a compact design
+The **internal structure** is made up of a 3D printed rail and an acrylic platform. One section of the rail is glued to the inside of the PVC, the other section is glued to an acrylic pannel. The electronics are then mounted this acrylic sled and slide into the case using the rail system. Using the rail and acrylic sled makes it easy to remove/access the electronics and holds everything in place. The electronics stack up on the slide allowing for a compact design
 
 ![IMG_20190507_130937](https://user-images.githubusercontent.com/22950096/98614115-a43b4880-22ac-11eb-96a5-9fa5778ba7c6.jpg)
 _*Note that the image above does not include full electronics or official electronics layout._
@@ -105,15 +105,9 @@ _*Note that the image above does not include full electronics or official electr
 
 ## Objectives
 
-### Overall Targets:
-
 *  Low cost
 
 *  Durable
-
-### Electrical Function Targets:
-<details>
-<summary>Show More</summary>
 
 *  Senses underwater pressure for depth
 
@@ -123,28 +117,17 @@ _*Note that the image above does not include full electronics or official electr
 
 *  Senses salinity
 
-*  Battery life of at least 1 week
+*  Battery life of at least 3 months
 
 *  Clean and user-friendly electronics packaging
 
 *  Keeps time for data collections
 
 *  Connects to user easily
-</details>
-
-### Casing Function Targets:
-<details>
-<summary>Show More</summary>
 
 *  Waterproof
 
 *  Remains in the location of placement
-
-*  Electronics are securely mounted
-
-*  Simple design
-
-*  Aesthetically pleasing
 
 *  Safe for the environment
 
@@ -153,26 +136,22 @@ _*Note that the image above does not include full electronics or official electr
 *  Easy internal access
 
 *  Easy to retrieve and transport
-</details>
 
 ## Outcomes
 
 Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement with an accuracy of less than 5 parts per million. Future developments will have flow sensing from the use of multiple high-accuracy pressure sensors. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes. The device currently costs ~ $200 with these specifications and custom parts and takes about 10 hours to assemble and program.
 
+<!--
 ### Field Test January 2020
 ![FieldTestphoto](https://user-images.githubusercontent.com/22950096/98614763-ef099000-22ad-11eb-8338-27d382e8bbb8.JPG)
 ![Turbidityresults](https://user-images.githubusercontent.com/46762333/80996902-72c15c00-8df5-11ea-9c2e-b5dc42e5fc3a.JPG)
 ![TDSResults](https://user-images.githubusercontent.com/46762333/80996988-91275780-8df5-11ea-907d-722e793f9230.JPG)
 ![BatteryResults](https://user-images.githubusercontent.com/46762333/80997060-ad2af900-8df5-11ea-9e59-19daa2c9bf59.JPG)
-
+-->
 
 ## Future
 
-Updating the Smart Rock to improve reliability and ease of use. Simplifying electronics so that the salinity sensor board is built into the main feather breakout and replacing all the dupont wires and standardizing to JST connectors to make assembly straightforward and user-friendly.
- 
-Preparing for manufacturing Smart Rock Rev. 3
-
-Preparing for CUAHSI workshop in summer 2020.
+Improving the Smart Rock's reliability and ease of use. Updating that software so the user has more control and calibration is easier. 
 
 ## Resource List
 
@@ -183,7 +162,7 @@ Link to Github page where code, design files, and guides can be found [here](htt
 Here are Resources from the 2019 CUAHSI workshop can be found [here](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Workshop%20Materials https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Workshop%20Materials)
 
 ## Key Words
-OPEnS, SmartRock, Smart Rock, Feather M0, Adalogger, Arduino, Stream, Water Monitor, Hydrological Data, Hydrological Monitoring, Pressure, Temperature, Electrical Conductivity, Dissolved Solids, Turbidity, pH, seasonal streams, small streams
+OPEnS, SmartRock, Smart Rock, Feather M0, Adalogger, Arduino, Stream, Water Monitor, Hydrological Data, Hydrological Monitoring, Pressure, Temperature, Electrical Conductivity, Dissolved Solids, Turbidity, seasonal streams, small streams
 
 ## References
 
