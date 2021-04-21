@@ -15,13 +15,14 @@
 #### [Calibrate Turbidity]()
 #### [Calibrate OsmoPod]()
 
-## In House Parts
+## Assembly
 
 #### [EC Breakout Board](https://github.com/OPEnSLab-OSU/SmartRock/wiki/EC-Breakout-Board)
 #### [OsmoPod](https://github.com/OPEnSLab-OSU/SmartRock/wiki/OsmoPod)
 #### [Hypnos](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Hypnos)
 
 #### [Acrylic Face Plate Assembly](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Acrylic-Faceplate-Assembly-Guide)
+#### [PVC Enclosure]()
 
 ## Validation
 
