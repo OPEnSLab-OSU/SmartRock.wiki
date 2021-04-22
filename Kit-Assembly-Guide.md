@@ -31,7 +31,7 @@ Electronics
 - [ ] Acrylic Faceplate
 
 Additional Items
-- [ ] Descant Packet (5x)
+- [ ] Descant Packet (2x)
 - [ ] Super Glue
 
 
