@@ -1,4 +1,10 @@
-Welcome to the Operation Guide.
+Welcome to the Operation Guide. To start using your Smart Rock please charge the 3.3V Li-Po battery using the included charger.
+
+On the bottom of the Hypnos board there is a holder for the coin cell battery to attach. The positive pole of the battery points away from the board and makes contact with the protruding metal housing. Next comes the SD card which is installed with the contacts facing the board. When the SD card is installed it should go in easily and click in place.
+
+With the feather M0 installed on the Hypnos, plug the feather into a computer using the included micro-USB cable. The computer should have a serial monitor installed, we use the one that comes with the Arduino IDE. Have the serial monitor ready so when it boots up you can set the time on the clock, if you don't get to it before it goes to sleep/ starts taking data it should take the time from the computer it is plugged into and use that. You can power off the Smart Rock and check the SD card to make sure the correct time is stored on the SD card. To ensure the time is set, power on the Smart Rock using the 3.3V Li-Po battery and let it collect a data point or two and check the SD card to make sure the time is being kept correctly. 
+
+If everything looks good, you are good to deploy your unit after validating/ calibrating the sensors to your liking.
 
 
 ## Troubleshooting
