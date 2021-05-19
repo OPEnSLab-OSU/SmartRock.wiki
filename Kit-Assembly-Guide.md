@@ -31,7 +31,7 @@ Electronics
 - [ ] Acrylic Faceplate
 
 Additional Items
-- [ ] Descant Packet (2x)
+- [ ] Desiccant Packet (2x)
 - [ ] Super Glue
 
 More information about parts and where to source them can be found in the [Bill of Materials](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Bill-of-Materials).
