@@ -9,7 +9,7 @@ Hardware
 - [ ] 10mm M3 Screw (4x)
 - [ ] 3" Velcro Cable Tie
 
-Laser cut parts
+Laser Cut Parts
 - [ ] Sled_Base
 - [ ] Electronics_Mount
 - [ ] Turbidity_Mount
