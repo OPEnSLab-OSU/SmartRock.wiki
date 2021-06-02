@@ -30,13 +30,13 @@ Item Description | Notes | Quantity per 1 SR | Part Number | Dist. Website | In 
 ------ | ------ | ------ | ------- | ------ | ------ 
 Feather M0 Basic Proto | Microcontroller | 1 | 2772 | [Adafruit](https://www.adafruit.com/product/2772) | A,B
 Hypnos Board | Data logging, system power, real time clock. | 1 | #### |  | A,B,C
+EC Breakout Board | Main Board | 1 | #### |  | A,B,C
 MicroSD Card with adapter | For storing data in Hypnos. | 1 | #### | [Amazon](https://www.amazon.com/SanDisk-Mobile-MicroSDHC-SDSDQM-B35A-Adapter/dp/B004ZIENBA/) | A,B
 CR1220 Coin Cell | For keeping time when battery is removed. | 1 | 54ZU79 | [Grainger](https://www.grainger.com/product/GRAINGER-APPROVED-1220-54ZU79) | A,B
 Battery Charger | Charge lipo battery cell | 1 | 1304 | [Adafruit](https://www.adafruit.com/product/1304) | A,B
 Lithium Ion Battery | 3.7V 2200mAh | 1 | 1781 | [Adafruit](https://www.adafruit.com/product/1304) | A,B
 3-pin JST Cable | 100mm long | 1 | 4336 | [Adafruit](https://www.adafruit.com/product/4336) | A,B
-OsmoPod | MS5803 and EC | 1 | #### |  | A,B,C
-EC Breakout Board | Main Board | 1 | #### |  | A,B,C
+Turbidity Breakout Board | Comes with turbidity sensor | 1 |  | [DFRobot]() | A,B
 
 **Acrylic Face Plate**
 
