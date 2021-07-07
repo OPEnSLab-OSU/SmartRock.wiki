@@ -2,7 +2,7 @@
     <img src="https://user-images.githubusercontent.com/22950096/106803380-03dd9180-6619-11eb-9fe8-4dbe40daf72f.png" alt="logo" height="150"></a>
 <p>
 
-Project Leads: **Colin Hale-Brown** and **Martin Escoto**
+Project Leads: **Colin Hale-Brown** and **Brenda Fasse**
 
 Interest in the project? Email us at: halebroc@oregonstate.edu
 
@@ -94,14 +94,13 @@ More information about the Hypnos Board can be found [here](https://github.com/O
 
 The **outer case** is made of a piece of PVC with an union fitting at one end and a cap at the other. The union fitting and cap are mounted to the PVC using a layer of primer, then a layer of PVC cement. The smaller diameter, unthreaded, section of the union fitting is discarded and replaced with a circular piece of acrylic. This piece of acrylic has laser-cut holes for the sensors to be epoxied to make water-tight. The o-ring in the union fitting is coated in silicone grease to ensure a waterproof seal when the end of the union fitting is screwed back on with the acrylic. This modded union fitting design is used so that the electronics may be accessed and so that we can have the sensors protruding from one end without getting their wires twisted and tangled when the end is removed. 
 
-![IMG_20190507_130956](https://user-images.githubusercontent.com/22950096/98614002-5d4d5300-22ac-11eb-9148-3ed21c823566.jpg)
-_*Note that the image above does not include full electronics or official electronics layout._
+![SmartRock_Enclosure](https://user-images.githubusercontent.com/22950096/124837006-dfc00c80-df38-11eb-9002-7ebd81290e0e.PNG)
+_*Note this image is just the PVC enclosure._
 
-The **internal structure** is made up of a 3D printed rail and an acrylic platform. One section of the rail is glued to the inside of the PVC, the other section is glued to an acrylic pannel. The electronics are then mounted this acrylic sled and slide into the case using the rail system. Using the rail and acrylic sled makes it easy to remove/access the electronics and holds everything in place. The electronics stack up on the slide allowing for a compact design
+The **internal structure** is made up of an acrylic platform that slides into the PVC enclosure. The electronics are then mounted this acrylic structure and slid into the case. Using the acrylic structure makes it easy to remove/access the electronics and holds everything in place. The electronics stack up on the slide allowing for a compact design.
 
-![IMG_20190507_130937](https://user-images.githubusercontent.com/22950096/98614115-a43b4880-22ac-11eb-96a5-9fa5778ba7c6.jpg)
-_*Note that the image above does not include full electronics or official electronics layout._
-
+![SmartRock_AcrylicStructure](https://user-images.githubusercontent.com/22950096/124837952-b56f4e80-df3a-11eb-936f-739e94609acf.PNG)
+_*Note that the image above does not include electronics._
 
 ## Objectives
 
@@ -151,7 +150,7 @@ Current capabilities of Smart Rock sensors are depth measurement with accuracy w
 
 ## Future
 
-Improving the Smart Rock's reliability and ease of use. Updating that software so the user has more control and calibration is easier. 
+The Smart Rock team is constantly manufacturing, developing and revising the Smart Rock to improve the user experience and improve the quality of the Smart Rock. 
 
 ## Resource List
 
