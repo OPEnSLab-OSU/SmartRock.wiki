@@ -120,6 +120,8 @@ Additional Materials
 * Coin Cell Battery
 * Sled Assembly
 
+** Electronics Assembly Procedure**
+
 1. Insert the coin cell battery into the Appropriate slot on the Hypnos Board. The positive side of the battery faces outward from the board.
 
 2. Plug the SD card into a computer and confirm that a config file is loaded.
@@ -139,12 +141,14 @@ Additional Materials
 * Acrylic Faceplate With sensors 
 * Turbidity Wire
 
+**Sensor Assembly Procedure**
+
 1. Inspect both ends of the Turbidity Wire and uncoil it slightly. Take the end with the clip and plug it into the **Turbidity sensor**, the remaining end will plug into the white connector on the Turbidity Breakout Board. This cable is directional please double check it is in correctly.
 
 2. Plug in the 2-pin and the 4-pin wires from the OsmoPod to the EC Breakout Board 
 
 ## Conclusion
 
-The sled should be able to go into 
+The sled should slide into the enclosure relatively easily. Center the acrylic faceplate and ensure it is resting flush before screwing on the top of the union fitting.
 
 If you are interested in how the in "house parts" are built you can visit the In-House Parts section of the wiki to find their assembly guides.
