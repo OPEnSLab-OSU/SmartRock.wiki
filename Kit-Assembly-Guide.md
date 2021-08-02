@@ -63,25 +63,27 @@ Additional Materials
 
 **Sled Assembly Procedure**
 
-1. Layout the Electronics_Mount and the EC Breakout board as seen. Take two 10mm screws and capture them with 1 nut to make posts for mounting the electronics. 
+1. Layout the Electronics_Mount with the sloped corners in the top left. Take two 10mm screws putting them up through the Electronics Mount in opposite corners and capturing each with 1 nut to make posts. 
 
-2. Set the EC Breakout board on the posts and capture it with another nut. 
+2. Set the EC Breakout board on the posts of the Electronics_Mount with the JST Connects on the Right. Then capture it with another nut on each post. 
+
+3. Layout the Turbidity_Mount with the sloped corners in the top left corner. Take two 10mm screws and put them up through the Turbidity_Mount in opposite corners. Capture each of them with 1 nut to make posts. 
+
+4. Set the Turbidity Breakout Board on the standoffs with the Blue Box on top and switch on bottom and capture it with two more nuts.
+
+5. Take the 3" Velcro Cable tie and stick it to its self making a loop. Put this around the battery mount lining it up with the slot. 
+
+6. Take the Electronics_Mount with the EC Breakout Board mounted and mesh it with the battery mount in the two slots on the prints side. Make sure the Velcro tie is sitting in the slot not interfering with the two parts touching. Take the Turbidity_Mount with the Turbidity Breakout board attached and slot it over both the Battery Mount onto the Electronics_Mount's tabs.
+
+7. With the Mounts and print slotted together drop it into the Sled_Base using the Tabs and slots making sure the Velcro tie doesn't interfere.
+
+8. Take two 8mm bolts and drop them through the Battery_Mount into the Sled_Base. Capture them with a nut on the bottom of the Sled_Base.
+
+9. Plug the 3-pin JST into the Turbidity breakout board in the beige connector closer to the EC Breakout Board. Tuck the cable in by Wrap it in one loop and plug it in the the 3-pin JST plug on the EC Breakout Board.
 
 <!-- 
 ![Turbidity_SledAssembly](https://github.com/OPEnSLab-OSU/SmartRock/blob/master/Previous%20Revisions/media/Sled_RailAssembly.gif)
 -->
-
-1. To start assembling the sled, populate the Turbidity and EC Breakout Mounts with 10mm M3 screws and capture them with nuts.
-
-2. Add the turbidity breakout board to the Turbidity_Mount and the EC breakout board to the Electronics_Mount on their stand-offs and capture them with another nut. On The EC Breakout Board the LEDs and Switch should face up with the JST Connectors on the high side of the sloped piece. The turbidity breakout board should have the larger JST connector on the high side of the sloped mount. 
-
-3. Matching the tabs and corresponding slots, attach the Electronics_Mount and the Battery_Mount together fitting the velcro into the provided channel.
-
-3. Slip the Turbidity_Mount onto the Battery_Mount and slide back to connect onto the remaining tabs on the Electronics_Mount.
-
-4. Drop the assembly onto the sled in the corresponding tabs and mount with the two 8mm M3 screws captured with nuts on the underside of the Sled_Base.
-
-5. Plug-in the 3-pin JST cable to the EC Breakout Board and twist the cable to wind it once then plug the other end into the Turbidity Breakout Board in the smaller, tan JST connector. 
 
 <!--
 ### Enclosure Assembly
@@ -108,7 +110,7 @@ Additional Materials
 5. Once the super glue has set use the sled to check that it is straight enough to go all the way in. The front edge of the two rails should be flush.
 -->
 
-### Assembly Electronics
+### Electronics Assembly
 
 **Materials**
 
@@ -116,5 +118,33 @@ Additional Materials
 * Hypnos Board
 * Micro-SD Card
 * Coin Cell Battery
+* Sled Assembly
+
+1. Insert the coin cell battery into the Appropriate slot on the Hypnos Board. The positive side of the battery faces outward from the board.
+
+2. Plug the SD card into a computer and confirm that a config file is loaded.
+
+3. With the config file confirmed plug the SD card into the Hypnos Board. The gold pins on the card face the PCB of the Hypnos.
+
+4. Stack the Feather onto the Female headers on the Hypnos Board. Make sure the two are aligned and every pin is in a header, there should be no extra pins. 
+
+5. Stack the Feather and Hypnos on to the EC Breakout Board on the Sled. Ensure once again there are no extra headers. 
+
+6. Double check the stack of PCBs to ensure they are completely plugged in and secure. 
+
+### Sensor Assembly
+
+**Materials**
+
+* Acrylic Faceplate With sensors 
+* Turbidity Wire
+
+1. Inspect both ends of the Turbidity Wire and uncoil it slightly. Take the end with the clip and plug it into the **Turbidity sensor**, the remaining end will plug into the white connector on the Turbidity Breakout Board. This cable is directional please double check it is in correctly.
+
+2. Plug in the 2-pin and the 4-pin wires from the OsmoPod to the EC Breakout Board 
+
+## Conclusion
+
+The sled should be able to go into 
 
 If you are interested in how the in "house parts" are built you can visit the In-House Parts section of the wiki to find their assembly guides.
