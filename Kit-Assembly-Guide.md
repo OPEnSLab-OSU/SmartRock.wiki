@@ -63,11 +63,11 @@ Additional Materials
 
 **Sled Assembly Procedure**
 
-1. Layout the Electronics_Mount with the sloped corners in the top left. Take two 10mm screws putting them up through the Electronics Mount in opposite corners and capturing each with 1 nut to make posts. 
+1. Lay out the Electronics_Mount with the sloped corners in the top left. Take two 10mm screws putting them up through the Electronics Mount in opposite corners and capturing each with 1 nut to make posts. 
 
 2. Set the EC Breakout board on the posts of the Electronics_Mount with the JST Connects on the Right. Then capture it with another nut on each post. 
 
-3. Layout the Turbidity_Mount with the sloped corners in the top left corner. Take two 10mm screws and put them up through the Turbidity_Mount in opposite corners. Capture each of them with 1 nut to make posts. 
+3. Lay out the Turbidity_Mount with the sloped corners in the top left corner. Take two 10mm screws and put them up through the Turbidity_Mount in opposite corners. Capture each of them with 1 nut to make posts. 
 
 4. Set the Turbidity Breakout Board on the standoffs with the Blue Box on top and switch on bottom and capture it with two more nuts.
 
