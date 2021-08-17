@@ -4,11 +4,14 @@
 
 Project Leads: **Colin Hale-Brown** and **Brenda Fasse**
 
-Interest in the project? Email us at: halebroc@oregonstate.edu
-
-_To return to the OPEnS Lab wiki click [HERE](https://github.com/OPEnSLab-OSU/SmartRock)._
+Interested in the project? Email us at: halebroc@oregonstate.edu
 
 **We are taking pre-orders for the V3 Smart Rock at the form [HERE](https://forms.gle/heTsUhmxyKFWzNU9A).**
+
+**Smart Rock Virtual Workshop with CUAHSI**: [Open Hydrological Sensor Technologies: DIY Stream Sensor Networks](https://www.cuahsi.org/education/training/training-and-workshops/open-hydrological-sensor-technologies-diy-stream-sensor-networks):
+Monday September 20 - Wednesday September 22, 9:00 am PT  - 12:00 pm PT. [**Register**](https://web.cvent.com/event/a9b4330e-efd9-4988-a294-09152a079004/summary) by August 30 at 11:59 PM ET.
+
+_To return to the OPEnS Lab wiki click [HERE](https://github.com/OPEnSLab-OSU/SmartRock)._
 
 ## Overview
 Current hydrological modelling is missing data from small and seasonal streams. Data collection on these streams is sparse with measurements, if any data is taken at all. Small streams are often ignored in hydrological modelling by entities that generate public data of water resources. The ecological health of habitats for fish depends on the flow of these small streams during different seasons. monitoring can be expensive and exclusive to organizations that can afford to do so. Current barriers prevent current hydrological modeling being informed by small and seasonal streams. 
