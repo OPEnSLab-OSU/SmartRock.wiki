@@ -7,10 +7,10 @@ Project Leads: **Colin Hale-Brown**, **Brenda Fasse**, and **Annika Sundstorm**
 Interested in the project? Email us at: halebroc@oregonstate.edu
 
 <!--**We are taking pre-orders for the V3 Smart Rock at the form [HERE](https://forms.gle/heTsUhmxyKFWzNU9A).**-->
-
+<!--
 **Smart Rock Virtual Workshop with CUAHSI**: [Open Hydrological Sensor Technologies: DIY Stream Sensor Networks](https://www.cuahsi.org/education/training/training-and-workshops/open-hydrological-sensor-technologies-diy-stream-sensor-networks):
 Monday September 20 - Wednesday September 22, 9:00 am PT  - 12:00 pm PT. [**Register**](https://web.cvent.com/event/a9b4330e-efd9-4988-a294-09152a079004/summary) by August 30 at 11:59 PM ET.
-
+-->
 _To return to the OPEnS Lab wiki click [HERE](https://github.com/OPEnSLab-OSU/SmartRock)._
 
 ## Overview
