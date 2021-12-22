@@ -35,6 +35,6 @@ Additional Materials
 
 9. Apply a small drop of super glue on either side of the slot on the inside of the face plate. 
 
-10. Align and insert the osmopod sensors so they clear the super glue and make a good seal against the face plate. Add more epoxy if there are any gaps or holes. The wires can stick straigh up into the air while the epoxy dries. 
+10. Align and insert the osmopod sensors so they clear the super glue and make a good seal against the face plate. Add more epoxy if there are any gaps or holes. The wires can stick straight up into the air while the epoxy dries. 
 
 8. Set somewhere safe to dry for at least 4 hours to set, overnight to completely harden.
