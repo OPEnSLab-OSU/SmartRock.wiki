@@ -1,6 +1,6 @@
 ## OsmoPod V1.0 Sensor Package
 
-More information about the OsmoPod can be found [Here](https://github.com/OPEnSLab-OSU/PNNLFluxV1/wiki/OsmoPod)
+<!-- More information about the OsmoPod can be found [Here](https://github.com/OPEnSLab-OSU/PNNLFluxV1/wiki/OsmoPod) -->
 
 ### Bill of Materials
 
@@ -57,8 +57,8 @@ I2C -YLW | SCL Hole
 
 9. Slide the heat shrink down over the exposed headers and organize the wires before gently heating the heat shrink sealing exposed headers.
 
-10. With the epoxy mixed, less than 10mL needed, apply it carefully to the top of the PCB until the entire PCB is covered. Apply super glue to the OsmoPod_Shield near the MS5083 sensor hole then apply the shield to the epoxied PCB and apply pressure until the super glue has set. Be careful to avoid getting superglue or epoxy in the MS5803 Sesnor and epoxy or glue on the EC Probes above the acrylic.  
+10. With the epoxy mixed, less than 10mL needed, apply it carefully to the top of the PCB until the entire PCB is covered. Apply the OsmoPod_Shield to the epoxied PCB and apply pressure until the super glue has set Add more epoxy if a holes or gaps can let water in. Be careful to avoid getting epoxy in the MS5803 Sensor or on the EC Probes above the acrylic.  
 
-11. Add more epoxy to close the gap between the PCB and the Acrylic shield if needed. Then clamp the two together (Once again using small binder clips) while the glue sets. 
+11. Set the Osmopod in a location to dry overnight, make sure it is upright while drying.
 
 The OsmoPod is ready to be tested and then installed on an acrylic face plate.
