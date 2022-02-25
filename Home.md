@@ -2,7 +2,9 @@
     <img src="https://user-images.githubusercontent.com/22950096/106803380-03dd9180-6619-11eb-9fe8-4dbe40daf72f.png" alt="logo" height="150"></a>
 <p>
 
-Project Leads: **Colin Hale-Brown**, **Brenda Fasse**, and **Annika Sundstorm**
+Project Leads: **Colin Hale-Brown**, **Brenda Fasse**
+
+<!-- Past team members **Annika Sundstorm** -->
 
 Interested in the project? Email us at: halebroc@oregonstate.edu
 
@@ -25,6 +27,7 @@ Smart Rock aims to create a low-cost device to monitor remote streams through th
 
 The Smart Rock is a submersible sensor suite that monitors water depth, temperature, turbidity, and salinity (EC) of a small stream over time and designed to be built by anyone with or without extensive experience in electronics.<!-- Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement that increases accuracy to less than 5 parts per million. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes.--> The device currently costs ~ $250 with these specifications and custom parts and takes about 10 hours to assemble and program.
 
+<!--
 | Specification  | Metric | Value| SR Version | Date |
 | ------------- | ------------- | ------------- | ------------- | -------------
 | Battery life	| Months  | In Testing | 3 |
@@ -32,6 +35,7 @@ The Smart Rock is a submersible sensor suite that monitors water depth, temperat
 | MS5803 Pressure | mbar | In Testing | 3 |
 | MS5803 Temperature | °C | In Testing | 3 | 
 | Turbidity | JTU | In Testing | 3 |
+-->
 
 ### Device Components Info
 
@@ -51,10 +55,33 @@ Smart Rock Use Validation:
 General Description/how it works: 
 The pressure sensor runs on 3 volts from a microcontroller or direct source. The MS5803 Pressure sensor uses piezoresistivity to output pressure readings. Piezoresistivity is the change in electrical resistivity of a semiconductor when mechanical strain is applied. The sensor converts an analog output into a 24 digit output that runs on the I2C protocol. The sensor additionally provides a 24 digit output for temperature. The sensor has been calibrated at 2 temperatures and 2 pressures and 6 coefficients are calculated and stored in a 128-bit PROM. When taking new readings, the device first reads this calibration data. The digital pressure data (D1) and digital temperature data (D2) are read and temperature and pressure are then calculated. Temperature is calculated in two steps: subtracting the read temperature from the reference temperature and comparing to the temperature coefficient from calibration. Then, the electrical sensitivity is read and the actual temperature calculation is used in another calculation regarding the pressure offset caused by temperature. Following I2C protocol communication, SDA (Serial Data) output conveys the pressure and temperature readings to a microcontroller.
 
+![pressure](https://user-images.githubusercontent.com/55994278/68499563-51006700-020e-11ea-9e18-eb9015dd35ad.png)
+
+MS580302BA Water Level Spec
+| Pressure | Condition | Min | Max | Unit |
+| -------- | --------- | --- | --- | ---- |
+| Operating Range | Full Accuracy | 300 | 1100 | mbar |
+| Extended Range | Linear Range | 10 | 2000 | mbar |
+| Absolute Accuracy | at 25°C |  |  |  mbar |
+| Absolute Accuracy | at 25°C |  |  |  mbar |
+| Absolute Accuracy | at 25°C |  |  |  mbar |
+| Absolute Accuracy | at 25°C |  |  |  mbar |
+| Maximum Error | VDD=1.8V...3.6V | -2.5 | +2.5 | mbar |
+| Stability |  | -1 | +1 | mbar/yr |
+
+MS580302BA Water Temperature Spec
+| Temperature | Condition | Min | Max | Unit |
+| ----------- | --------- | --- | --- | ---- |
+| Range |  | -40 | +85 | °C |
+| Absolute Accuracy | at 25°C | -0.8 | +0.8 | °C |
+| Absolute Accuracy | -20...85°C | -2.0 | +2.0 | °C |
+| Absolute Accuracy | -40...85°C | -4.0 | +4.0 | °C |
+| Maximum Error | VDD=1.8V...3.6V |-0.5 | +0.5 | °C |
+
+The data above is from the data sheet provided by the manufacturer, a complete data sheet for the sensor can be found [here](https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FMS5803-02BA%7FB3%7Fpdf%7FEnglish%7FENG_DS_MS5803-02BA_B3.pdf%7FCAT-BLPS0010) if you are interested in more details.
+
 Smart Rock Use Validation:
 	The pressure and temperature gives a two for one. Costing $10.72, this sensor provides the two primary measurements we need with one sensor. Measuring temperature and depth of a stream are the most useful in determining basic data about a remote and unknown stream. With a custom PCB designed for this sensor, connecting the sensor to the microcontroller is made easier. Following I2C protocol, the sensor is already implemented into LOOM_Library. This allows for the programming of the system to be simple. The sensor gives accurate and useful data within our budget. The size of the sensor is also fairly small and easy to make water proof.
-
-![pressure](https://user-images.githubusercontent.com/55994278/68499563-51006700-020e-11ea-9e18-eb9015dd35ad.png)
 
 </details>
 
@@ -141,7 +168,7 @@ _*Note that the image above does not include electronics._
 
 ## Outcomes
 
-Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement with an accuracy of less than 5 parts per million. Future developments will have flow sensing from the use of multiple high-accuracy pressure sensors. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes. The device currently costs ~ $200 with these specifications and custom parts and takes about 10 hours to assemble and program.
+Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement with an accuracy of less than 5 parts per million. Future developments will have flow sensing from the use of multiple high-accuracy pressure sensors. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes. The device currently costs ~ $250 with these specifications and custom parts and takes about 10 hours to assemble and program.
 
 <!--
 ### Field Test January 2020
@@ -153,7 +180,7 @@ Current capabilities of Smart Rock sensors are depth measurement with accuracy w
 
 ## Future
 
-The Smart Rock team is constantly manufacturing, developing and revising the Smart Rock to improve the user experience and improve the quality of the Smart Rock. 
+The Smart Rock team is developing and revising the Smart Rock to improve the user experience and improve the quality of the Smart Rock. 
 
 ## Resource List
 
