@@ -7,13 +7,12 @@
 ## Testing
 
 #### [Test Enclosure Seal](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Test-Enclosure-Seal)
-#### [Test OsmoPod]()
-#### [Test Electronics Stack]()
+<!-- #### [Test OsmoPod]()
+#### [Test Electronics Stack]() -->
 
 ## Calibration
 
-#### [Calibrate Turbidity]()
-#### [Calibrate OsmoPod]()
+#### [V3 Calibration](https://github.com/OPEnSLab-OSU/SmartRock/wiki/Smart-Rock-V3-Calibration)
 
 ## Assembly
 
