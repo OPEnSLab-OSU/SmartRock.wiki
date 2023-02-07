@@ -89,10 +89,10 @@ Smart Rock Use Validation:
 <summary>Turbidity Sensor</summary>
 
 General Description/ How it works:
-	Turbidity is the measurement of the cloudiness in a liquid. This sensor uses a measurement of light transmittance to determined the total suspended solids (TSS) in the liquid. TSS increases with turbidity. Turbidity is measured in JTU which can be used to determine the cleanliness of the water, water erosion, and pollution. The sensor gives an analog output that can be converted to a measurement in JTU. Using a laser signal between two nodes, the device can convert cloudiness to JTU.
+	General Description/ How it works: Turbidity is the measurement of cloudiness in a liquid due to suspended solids. This sensor uses light transmittance to measure the cloudiness and determine the total suspended solids (TSS) in a liquid. Turbidity (measured in JTU) and TSS can be a good indication of the cleanliness of a water sample as well as a way to detect erosion and some pollutants. The sensor gives an analog output that can be converted to a measurement in JTU. 
 
 Smart Rock Use Validation:
-	Turbidity in a stream can indicate the overall quality of the water and gives an idea for the amount of erosion occurring. Adding this sensor to the Smart Rock is both cheap and simple. The sensor from DF Robot costs $9.90, making it easy to keep Smart Rock inexpensive. The sensor can be hooked up to the Smart Rock through three easy connections, 3V power, GND, and an analog port. Implementing the sensor board to the electronics is relatively simple because it comes with a PCB that can be wired to the Smart Rock EC Breakout Board.
+	Smart Rock Use Validation: Turbidity in a stream gives us some insight into the overall quality of the water the amount of erosion occurring. Adding this sensor to the Smart Rock is both cheap and simple. This sensor from DF Robot costs $9.90, making it easy to keep Smart Rock inexpensive. The sensor can be hooked up to the Smart Rock through three easy connections; 3V power, GND, and an analog port. Implementing the sensor board to the electronics is relatively simple because it comes with a PCB that can be wired to the Smart Rock EC Breakout Board.
 
 ![Turbidity](https://user-images.githubusercontent.com/55994278/68499653-92911200-020e-11ea-93e1-7fa27406e73d.png)
 
