@@ -184,11 +184,11 @@ The Smart Rock team is developing and revising the Smart Rock to improve the use
 
 ## Resource List
 
-Link to Github page where code, design files, and guides can be found [here](https://github.com/OPEnSLab-OSU/SmartRock).
+[Github repository](https://github.com/OPEnSLab-OSU/SmartRock) where code, design files, and guides can be found.
 
 ### Tutorials
 
-Here are Resources from the 2019 CUAHSI workshop can be found [here](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Workshop%20Materials https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Workshop%20Materials)
+Here are resources from the [2020](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Workshop%20Materials/CUAHSI%202020) and [2021](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Workshop%20Materials/CUAHSI%202021) CUAHSI workshops.
 
 ## Key Words
 OPEnS, SmartRock, Smart Rock, Feather M0, Adalogger, Arduino, Stream, Water Monitor, Hydrological Data, Hydrological Monitoring, Pressure, Temperature, Electrical Conductivity, Dissolved Solids, Turbidity, seasonal streams, small streams
