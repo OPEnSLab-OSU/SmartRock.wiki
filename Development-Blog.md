@@ -34,5 +34,4 @@ With these changes made, our last point of leakage seems to be the interface bet
 
 # Dev Update #2: Version 4 - Laser Cutter Calibration of Tolerances (2/15/2023)
 
-
-- B
+After getting our new 6.35mm and 3.00mm cast acrylic in, we realized that some slots and tabs need to be adjusted accordingly
