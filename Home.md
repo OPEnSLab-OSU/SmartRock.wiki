@@ -4,7 +4,7 @@
 
 Project Leads: **Colin Hale-Brown**, **Chris Milford**, **Bryce Truong**
 
-Past team members **Annika Sundstorm** **Brenda Fasse**
+Past team members **Annika Sundstorm**, **Brenda Fasse**
 
 Interested in the project? Email us at: halebroc@oregonstate.edu, milfordc@oregonstate.edu, truonbry@oregonstate.edu
 
