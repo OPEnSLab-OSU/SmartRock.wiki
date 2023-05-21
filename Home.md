@@ -4,9 +4,9 @@
 
 Project Leads: **Colin Hale-Brown**, **Chris Milford**, **Bryce Truong**
 
-<!-- Past team members **Annika Sundstorm** **Brenda Fasse**-->
+Past team members **Annika Sundstorm** **Brenda Fasse**
 
-Interested in the project? Email us at: halebroc@oregonstate.edu
+Interested in the project? Email us at: halebroc@oregonstate.edu, milfordc@oregonstate.edu, truonbry@oregonstate.edu
 
 <!--**We are taking pre-orders for the V3 Smart Rock at the form [HERE](https://forms.gle/heTsUhmxyKFWzNU9A).**-->
 <!--
