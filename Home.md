@@ -2,7 +2,9 @@
     <img src="https://user-images.githubusercontent.com/22950096/106803380-03dd9180-6619-11eb-9fe8-4dbe40daf72f.png" alt="logo" height="150"></a>
 <p>
 
-Project Leads: **Colin Hale-Brown**, **Chris Milford**, **Bryce Truong**
+Project Leads: **Colin Hale-Brown**, **Chris Milford**
+
+Project Members: **Bryce Truong**
 
 Past team members **Annika Sundstorm**, **Brenda Fasse**
 
