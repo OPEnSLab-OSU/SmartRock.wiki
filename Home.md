@@ -119,6 +119,8 @@ General Description/How it works:
 ![EC_Breakout](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/41abf3ac-2b37-4b69-aa92-20705a953091)
 
 We are currently developing a new EC circuit which has led to promising data that may outcompete the Wenner circuit in both range of operation and consistency. This new circuit will use a "sample and hold" rather than signal rectifier to sample its data points, which increases consistency and allows us to avoid using diodes that limit our minimum signals.
+
+Last Edited: 4/8/2024
  
 </details>
 
