@@ -111,6 +111,16 @@ Smart Rock Use Validation:
 </details>
 
 <details>
+<summary>Electrical Conductivity Sensor</summary>
+
+General Description/How it works:
+	Electrical conductivity (in uS/cm) is the measurement of how well a sample of water conducts electricity. This is dependent on the number of dissolved ions in the water which means electrical conductivity is proportional, but not identical to total dissolved solids (TDS). The sensor being used to measure electrical conductivity is a small four probe tab attached to an in house PCB. The in house PCB is a Wenner circuit designed to drive current through the four probes and output voltage and current through the probes in digital values that are easy to convert to uS/cm with a calibration curve.
+
+Smart Rock Use Validation:
+	Having an electrical conductivity measurement on the Smart Rock is cost effective and important to proving the capability of the sensor package. Electrical conductivity can be very good for assessing water quality on a chemical scale and measuring metrics such as pollution, purity, drinkability, and salinity. 
+</details>
+
+<details>
 <summary>OPEnS Lab Hypnos</summary>
 
 General Description/ How it works:
