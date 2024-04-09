@@ -111,13 +111,12 @@ Smart Rock Use Validation:
 </details>
 
 <details>
-<summary>Electrical Conductivity Sensor</summary>
+<summary>EC Breakout</summary>
 
 General Description/How it works:
-	Electrical conductivity (in uS/cm) is the measurement of how well a sample of water conducts electricity. This is dependent on the number of dissolved ions in the water which means electrical conductivity is proportional, but not identical to total dissolved solids (TDS). The sensor being used to measure electrical conductivity is a small four probe tab attached to an in house PCB. The in house PCB is a Wenner circuit designed to drive current through the four probes and output voltage and current through the probes in digital values that are easy to convert to uS/cm with a calibration curve.
+	The EC Breakout board is the baseboard of the Smart Rock. With headers for the OPEnS Lab Hypnos and Adafruit Feather M0 to stack on, this board hosts the Wenner circuit for the EC sensor as well as routes all sensor data into the ADS1115 (Analog to digital converter) to be sent to the Hypnos through the I2C bus. We are currently developing Smart Rocks using version 5 of the EC breakout board ([SmartRock_4-pin_EC_Breakout-v5](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/PCB/4-pin_EC_Breakout)), schematic shown below.
 
-Smart Rock Use Validation:
-	Having an electrical conductivity measurement on the Smart Rock is cost effective and important to proving the capability of the sensor package. Electrical conductivity can be very good for assessing water quality on a chemical scale and measuring metrics such as pollution, purity, drinkability, and salinity. 
+ 
 </details>
 
 <details>
