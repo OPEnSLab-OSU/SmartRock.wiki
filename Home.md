@@ -114,7 +114,9 @@ Smart Rock Use Validation:
 <summary>EC Breakout</summary>
 
 General Description/How it works:
-	The EC Breakout board is the baseboard of the Smart Rock. With headers for the OPEnS Lab Hypnos and Adafruit Feather M0 to stack on, this board hosts the Wenner circuit for the EC sensor as well as routes all sensor data into the ADS1115 (Analog to digital converter) to be sent to the Hypnos through the I2C bus. We are currently developing Smart Rocks using version 5 of the EC breakout board ([SmartRock_4-pin_EC_Breakout-v5](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/PCB/4-pin_EC_Breakout)), schematic shown below.
+	The EC Breakout board is the baseboard of the Smart Rock. With headers for the OPEnS Lab Hypnos and Adafruit Feather M0 to stack on, this board hosts the Wenner circuit for the EC sensor as well as routes all sensor data into the ADS1115 (Analog to digital converter) to be sent to the Hypnos through the I2C bus. We are currently developing Smart Rocks using version 5 of the EC breakout board ([SmartRock_4-pin_EC_Breakout-v5](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/PCB/4-pin_EC_Breakout)) shown below.
+
+![EC_Breakout](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/41abf3ac-2b37-4b69-aa92-20705a953091)
 
  
 </details>
