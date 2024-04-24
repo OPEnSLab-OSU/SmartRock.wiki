@@ -34,9 +34,10 @@ With these changes made, our last point of leakage seems to be the interface bet
 
 # Dev Update #2: Version 4 - Laser Cutter Calibration of Tolerances (2/15/2023)
 
-After getting our new 6.35mm and 3.00mm cast acrylic in, we realized that some slots and tabs need to be adjusted accordingly
+After getting our new 6.35mm and 3.00mm cast acrylic in, we realized that some slots and tabs need to be adjusted accordingly. After finding our laser cutter kerf, we adjusted the dimensions of our acrylic so that the tabs fit snugly in the slots.
 
 
 
 # Dev Update #2: Version 4 - Battery Life Test (3/2/2024 - 4/6/2024)
 
+We finished a ~month long deployment of a fully assembled SmartRock version 4.0 to test how long we could theoretically deploy a device for. Usually, the devices are programmed to take data every 15 minutes, but for this test, we programed it to take data every 30 seconds. Using a multimeter, we measured a fully charged Lithium Ion Battery [Adafruit - 3.7V 10050mAh](https://www.adafruit.com/product/5035) to be 4.01 Volts, and then to verify, the first line of our .csv file's Analog Vbat reading is 4.004150391 Volts.
