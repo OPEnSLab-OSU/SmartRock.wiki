@@ -22,7 +22,7 @@ Currently, small streams are often ignored in hydrological modeling by entities 
 
 Smart Rock aims to create a low-cost device to monitor remote streams through the ideals and goals of citizen science. The device could be used as a learning tool for students, teachers, and other citizen scientists. Deploying Smart Rock in streams will allow for more accurate data collection of small and seasonal streams.
 
-![Cover](https://user-images.githubusercontent.com/22950096/106802651-160b0000-6618-11eb-814b-6e9be7e951d1.jpg)(https://github.com/OPEnSLab-OSU/SmartRock/assets/75811760/44862c22-42df-4285-9be3-02c0eeebf438)
+![Cover](https://github.com/OPEnSLab-OSU/SmartRock/assets/75811760/44862c22-42df-4285-9be3-02c0eeebf438)
 <!--- https://user-images.githubusercontent.com/22950096/106802651-160b0000-6618-11eb-814b-6e9be7e951d1.jpg, https://user-images.githubusercontent.com/22950096/103161041-477aeb00-4791-11eb-861f-7c8f8370842b.jpg, 98612647-70125880-22a9-11eb-8660-03565f0426d8.png -->
 
 ## Description
