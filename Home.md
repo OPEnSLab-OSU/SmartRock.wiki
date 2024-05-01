@@ -140,12 +140,12 @@ More information about the Hypnos Board can be found [here](https://github.com/O
 
 The **outer case** is made of a piece of PVC with an union fitting at one end and a cap at the other. The union fitting and cap are mounted to the PVC using a layer of primer, then a layer of PVC cement. The smaller diameter, unthreaded, section of the union fitting is discarded and replaced with a circular piece of acrylic. This piece of acrylic has laser-cut holes for the sensors to be epoxied to make water-tight. The o-ring in the union fitting is coated in silicone grease to ensure a waterproof seal when the end of the union fitting is screwed back on with the acrylic. This modded union fitting design is used so that the electronics may be accessed and so that we can have the sensors protruding from one end without getting their wires twisted and tangled when the end is removed. 
 
-![SmartRock_Enclosure](https://user-images.githubusercontent.com/22950096/124837006-dfc00c80-df38-11eb-9002-7ebd81290e0e.PNG)
+![SmartRock_Enclosure](https://github.com/OPEnSLab-OSU/SmartRock/assets/75811760/9ec8264b-4a92-42c3-be1f-3b84d96cc122)
 _*Note this image is just the PVC enclosure._
 
 The **internal structure** is made up of an acrylic platform that slides into the PVC enclosure. The electronics are then mounted this acrylic structure and slid into the case. Using the acrylic structure makes it easy to remove/access the electronics and holds everything in place. The electronics stack up on the slide allowing for a compact design.
 
-![SmartRock_AcrylicStructure](https://user-images.githubusercontent.com/22950096/124837952-b56f4e80-df3a-11eb-936f-739e94609acf.PNG)
+![SmartRock_AcrylicStructure](https://github.com/OPEnSLab-OSU/SmartRock/assets/75811760/00c9e066-76bb-406b-9a49-ebbcdb9f72e8)
 _*Note that the image above does not include electronics._
 
 ## Objectives
