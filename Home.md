@@ -109,7 +109,8 @@ The full test can be viewed [here](https://github.com/OPEnSLab-OSU/SmartRock/blo
 
 In this test we observed marginal benefit from using the black turbidity cap, however it still had slightly more consistency so we will continue to use it. 
 
-![Turb Test](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/b0ad45f1-2ef0-4c0a-9015-3c23e13ef93c)
+![Turb Test](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/e228da4a-256d-4ce9-a22a-1bb09d8f1675)
+
 
 
 
