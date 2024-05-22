@@ -105,7 +105,7 @@ To resolve this we designed 3d printed caps to cover the sensor in an attempt to
 
 ![Turbidity cap](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/1ceab77d-a1f5-4326-8f35-a9cca0772860)
 
-The full test can be viewed here: 
+The full test can be viewed [here](https://github.com/OPEnSLab-OSU/SmartRock/blob/master/Documentation/Turidity%20Cap%20Test.pdf)
 
 
 
