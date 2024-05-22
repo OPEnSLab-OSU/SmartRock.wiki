@@ -107,6 +107,10 @@ To resolve this we designed 3d printed caps to cover the sensor in an attempt to
 
 The full test can be viewed [here](https://github.com/OPEnSLab-OSU/SmartRock/blob/master/Documentation/Turidity%20Cap%20Test.pdf)
 
+In this test we observed marginal benefit from using the black turbidity cap, however it still had slightly more consistency so we will continue to use it. 
+
+![Turb Test](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/b0ad45f1-2ef0-4c0a-9015-3c23e13ef93c)
+
 
 
 </details>
