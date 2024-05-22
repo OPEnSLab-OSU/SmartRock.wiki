@@ -91,12 +91,21 @@ Smart Rock Use Validation:
 <summary>Turbidity Sensor</summary>
 
 General Description/ How it works:
-	General Description/ How it works: Turbidity is the measurement of cloudiness in a liquid due to suspended solids. This sensor uses light transmittance to measure the cloudiness and determine the total suspended solids (TSS) in a liquid. Turbidity (measured in JTU) and TSS can be a good indication of the cleanliness of a water sample as well as a way to detect erosion and some pollutants. The sensor gives an analog output that can be converted to a measurement in JTU. 
+	General Description/ How it works: Turbidity is the measurement of cloudiness in a liquid due to suspended solids. This sensor uses light transmittance to measure the cloudiness and determine the total suspended solids (TSS) in a liquid. Turbidity (measured in JTU) and TSS can be a good indication of the cleanliness of a water sample as well as a way to detect erosion and some pollutants. The sensor gives an analog output that we use to observe relative changes in turbidity. 
 
 Smart Rock Use Validation:
 	Smart Rock Use Validation: Turbidity in a stream gives us some insight into the overall quality of the water the amount of erosion occurring. Adding this sensor to the Smart Rock is both cheap and simple. This sensor from DF Robot costs $9.90, making it easy to keep Smart Rock inexpensive. The sensor can be hooked up to the Smart Rock through three easy connections; 3V power, GND, and an analog port. Implementing the sensor board to the electronics is relatively simple because it comes with a PCB that can be wired to the Smart Rock EC Breakout Board.
 
+
 ![Turbidity](https://user-images.githubusercontent.com/55994278/68499653-92911200-020e-11ea-93e1-7fa27406e73d.png)
+
+
+Unfortunately, this turbidity sensor is sensitive to ambient light. This means that there is some ambiguity of what causes turbidity data to rise or fall, actual TSS or light hitting the sensor.
+To resolve this we designed 3d printed caps to cover the sensor in an attempt to reduce incoming ambient light.
+
+![Turbidity cap](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/1ceab77d-a1f5-4326-8f35-a9cca0772860)
+
+
 
 </details>
 
