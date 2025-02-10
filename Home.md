@@ -92,7 +92,7 @@ Smart Rock Use Validation:
 
 How it works: One of the most important indicators of water quality is the total particulate matter suspended in the water. We measure this characteristic by using infrared light to determine the water’s turbidity or “cloudiness”. In order to do this, we use a method of measuring the backscatter of infrared light that is emitted from a transmitter, and returned to an adjacent receiver. 
 
-Why we changed: This method, described in a research paper by Theodore Langhorst (https://assets-eu.researchsquare.com/files/rs-2793579/v1/2ba5304e-41be-4b7c-9a20-8ce541fc2cef.pdf), is unaffected by ambient light, making it much more suitable for environmental use than our previous sensor (DFRobot’s Analog Turbidity sensor). This sensor is also contained in a smaller footprint, creates one less leak point in the faceplate, and is cheaper than the previous sensor, making it an all around upgrade to our previous versions.
+Why we changed: This method, described in a research paper by [Theodore Langhorst](https://assets-eu.researchsquare.com/files/rs-2793579/v1/2ba5304e-41be-4b7c-9a20-8ce541fc2cef.pdf), is unaffected by ambient light, making it much more suitable for environmental use than our previous sensor (DFRobot’s Analog Turbidity sensor). This sensor is also contained in a smaller footprint, creates one less leak point in the faceplate, and is cheaper than the previous sensor, making it an all around upgrade to our previous versions.
 
 
 
