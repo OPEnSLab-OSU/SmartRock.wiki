@@ -90,11 +90,10 @@ Smart Rock Use Validation:
 <details>
 <summary>Turbidity Sensor</summary>
 
-General Description/ How it works:
-	General Description/ How it works: Turbidity is the measurement of cloudiness in a liquid due to suspended solids. This sensor uses light transmittance to measure the cloudiness and determine the total suspended solids (TSS) in a liquid. Turbidity (measured in JTU) and TSS can be a good indication of the cleanliness of a water sample as well as a way to detect erosion and some pollutants. The sensor gives an analog output that we use to observe relative changes in turbidity. 
+How it works: One of the most important indicators of water quality is the total particulate matter suspended in the water. We measure this characteristic by using infrared light to determine the water’s turbidity or “cloudiness”. In order to do this, we use a method of measuring the backscatter of infrared light that is emitted from a transmitter, and returned to an adjacent receiver. 
 
-Smart Rock Use Validation:
-	Smart Rock Use Validation: Turbidity in a stream gives us some insight into the overall quality of the water the amount of erosion occurring. Adding this sensor to the Smart Rock is both cheap and simple. This sensor from DF Robot costs $9.90, making it easy to keep Smart Rock inexpensive. The sensor can be hooked up to the Smart Rock through three easy connections; 3V power, GND, and an analog port. Implementing the sensor board to the electronics is relatively simple because it comes with a PCB that can be wired to the Smart Rock EC Breakout Board.
+Why we changed: This method, described in a research paper by Theodore Langhorst (https://assets-eu.researchsquare.com/files/rs-2793579/v1/2ba5304e-41be-4b7c-9a20-8ce541fc2cef.pdf), is unaffected by ambient light, making it much more suitable for environmental use than our previous sensor (DFRobot’s Analog Turbidity sensor). This sensor is also contained in a smaller footprint, creates one less leak point in the faceplate, and is cheaper than the previous sensor, making it an all around upgrade to our previous versions.
+
 
 
 ![Turbidity](https://user-images.githubusercontent.com/55994278/68499653-92911200-020e-11ea-93e1-7fa27406e73d.png)
