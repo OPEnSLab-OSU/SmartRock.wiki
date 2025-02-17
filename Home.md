@@ -122,13 +122,15 @@ Smart Rock Use Validation:
 
 
 <details>
-<summary>Adafruit Feather M0 Basic Proto</summary>
+<summary>Central Electronics System</summary>
 
-General Description/how it works:
-	The Feather M0 Basic Proto is an Arduino-compatible microcontroller that runs on 3.3 volts. A 3.3 volt regulator allows for a 3.7 volt lithium polymer battery to be used. The feather has a 500mA peak current, has 20 GPIO pins, 10 analog inputs, and 1 analog output. These pins allow users to connect their sensors and motors to the controller to program readability and functions with Arduino.
+The central electronics of the Smart Rock consist of an [Adafruit FeatherM0 Proto](https://www.adafruit.com/product/2772) microcontroller and an OPEnS Lab Hypnos manager board.
 
-Smart Rock Use Validation:
-	The Feather M0 Basic Proto acts as the main microcontroller for Smart Rock. Integrated into the electronics stack, the feather gives inputs to sensors and other electronics and reads outputs. Sensors operate on the I2C interface and analog inputs. The Feather saves data to SD in a spreadsheet from the stream on Hypnos.
+	The Feather M0 Basic Proto is an Arduino-compatible microcontroller that runs on 3.3 volts. The Feather acts as the main microcontroller for Smart Rock. Integrated into the electronics stack, the Feather runs the Smart Rock code and operates the I2C interface to connect all of the peripheral devices together. The Feather saves data to the SD card as a .xlsx from the stream on Hypnos.
+
+The Hypnos board is an attachable precision I2C integrated real time clock and data logger. A coin cell battery is plugged into the board to keep time even when a battery is not connected through the Feather. The Hypnos also controls the rails on the central electronics stack to allow the device to "sleep" and save power between measurements. Data is saved and read to/from an SD card via I2C through the Hypnos.
+
+More information about the Hypnos Board can be found [here](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos).
 </details>
 
 
@@ -149,18 +151,6 @@ For more information on the version 5 of the 4-pin EC breakout board, check out 
 
 Last Edited: 2/17/2025
  
-</details>
-
-<details>
-<summary>OPEnS Lab Hypnos</summary>
-
-General Description/ How it works:
-	The Hypnos board is an attachable precision I2C integrated real time clock and data logger. A crystal is used to keep time and is temperature compensated inside the chip. A coin cell battery is plugged into the board to keep time even when the a feather battery is not connected. Data can be saved and read from SPI or I2C protocol communication.
-
-Smart Rock Use Validation:
-	The Smart Rock is using the Hypnos to keep temperature compensated time as well as storing all the data read by the sensors while in the stream bed. Smart Rock takes data every 15 minutes and this device allows such to happen. The RTC sends a square wave signal to a digital pin on the feather to wake the device from the power sleep to take data. Having this RTC allows for the device to keep time even in a low-power sleep mode.
-
-More information about the Hypnos Board can be found [here](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/Hypnos).
 </details>
 
 ### Casing Design
