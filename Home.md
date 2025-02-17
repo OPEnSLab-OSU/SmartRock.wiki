@@ -178,6 +178,17 @@ insert NTU->bentonite calibration here
 
 </details>
 
+<details>
+<summary>Adding Dissolved Oxygen to the Smart Rock!</summary>
+
+Now that we are arriving at a finalized state on the four main water characteristics we aimed to measure with the Smart Rock, it's time we tried exploring with some other crucial sensors. To start off, we are experimenting with a new I2C dissolved oxygen sensor that uses a semi-permeable membrane to separate the gasses from the surrounding water and measure oxygen concentration. This method can also be used to measure other important gasses, but oxygen will be the starting point for the Smart Rock.
+
+inset pic of DO sensor on faceplate
+
+One of the biggest roadblocks we are working to move past is the physical space limitation of the Smart Rock faceplate. With the current sensor layout, it is difficult to find a way to make the D.O. sensor fit, but we are looking into ways we can allocate more space for it.
+
+</details>
+
 ## Objectives
 
 *  Low cost
