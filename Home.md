@@ -126,7 +126,7 @@ Smart Rock Use Validation:
 
 The central electronics of the Smart Rock consist of an [Adafruit FeatherM0 Proto](https://www.adafruit.com/product/2772) microcontroller and an OPEnS Lab Hypnos manager board.
 
-	The Feather M0 Basic Proto is an Arduino-compatible microcontroller that runs on 3.3 volts. The Feather acts as the main microcontroller for Smart Rock. Integrated into the electronics stack, the Feather runs the Smart Rock code and operates the I2C interface to connect all of the peripheral devices together. The Feather saves data to the SD card as a .xlsx from the stream on Hypnos.
+The Feather M0 Basic Proto is an Arduino-compatible microcontroller that runs on 3.3 volts. The Feather acts as the main microcontroller for Smart Rock. Integrated into the electronics stack, the Feather runs the Smart Rock code and operates the I2C interface to connect all of the peripheral devices together. The Feather saves data to the SD card as a .xlsx from the stream on Hypnos.
 
 The Hypnos board is an attachable precision I2C integrated real time clock and data logger. A coin cell battery is plugged into the board to keep time even when a battery is not connected through the Feather. The Hypnos also controls the rails on the central electronics stack to allow the device to "sleep" and save power between measurements. Data is saved and read to/from an SD card via I2C through the Hypnos.
 
