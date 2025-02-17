@@ -107,6 +107,8 @@ In this test we observed marginal benefit from using the black turbidity cap, bu
 
 Luckily, we found a method described in a research paper by [Theodore Langhorst](https://assets-eu.researchsquare.com/files/rs-2793579/v1/2ba5304e-41be-4b7c-9a20-8ce541fc2cef.pdf), that is unaffected by ambient light making it much more suitable for environmental use than our previous sensor. This sensor is also contained in a smaller footprint, creates one less leak point in the faceplate, and is cheaper than the previous sensor making it an all around upgrade to our previous version.
 
+Insert VCNL on smart rock pic
+
 From our lab tests with this sensor, we can retrieve accurate measurements of turbidity in NTU after calibrating each sensor upon assembly. For our initial smart rocks, we calibrated these sensors with turbidity standard solutions. An example of one of these calibrations is shown below.
 
 Insert normal calibration here
