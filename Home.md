@@ -149,9 +149,11 @@ _*Note that the image above does not include electronics._
 <details>
 <summary>Switching to a new Turbidity Sensor!</summary>
 
+Through Smart Rock version 4, we were using [DFRobot's Analog Turbidity Sensor](https://www.dfrobot.com/product-1394.html) as it was cost effective, easy to use, and gave reliable qualitative results in a controlled setting. 
+
 ![Turbidity](https://user-images.githubusercontent.com/55994278/68499653-92911200-020e-11ea-93e1-7fa27406e73d.png)
 
-Through Smart Rock version 4, we were using [DFRobot's Analog Turbidity Sensor](https://www.dfrobot.com/product-1394.html) as it was cost effective, easy to use, and gave reliable qualitative results in a controlled setting. Unfortunately, this turbidity sensor is sensitive to ambient light. This means that there is some ambiguity of what causes turbidity data to rise or fall, actual TSS or light hitting the sensor. This was a major issue for Smart Rock as its intended use is outside where light changes frequently.
+Unfortunately, this turbidity sensor is sensitive to ambient light. This means that there is some ambiguity of what causes turbidity data to rise or fall, actual TSS or light hitting the sensor. This was a major issue for Smart Rock as its intended use is outside where light changes frequently.
 To remedy this we designed 3d printed caps to cover the sensor in an attempt to reduce incoming ambient light.
 
 ![Turbidity cap](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/1ceab77d-a1f5-4326-8f35-a9cca0772860)
