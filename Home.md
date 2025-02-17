@@ -4,7 +4,7 @@
 
 Project Leads: **Chris Milford**
 
-Project Members: **Bryce Truong**
+Project Members: **Bryce Truong**, **Tyler Slaght**
 
 Past team members **Annika Sundstorm**, **Brenda Fasse**, **Colin Hale-Brown**
 
