@@ -92,24 +92,21 @@ Smart Rock Use Validation:
 
 How it works: One of the most important indicators of water quality is the total particulate matter suspended in the water. We measure this characteristic by using infrared light to determine the water’s turbidity or “cloudiness”. In order to do this, we use a method of measuring the backscatter of infrared light that is emitted from a transmitter, and returned to an adjacent receiver. 
 
-Why we changed: This method, described in a research paper by [Theodore Langhorst](https://assets-eu.researchsquare.com/files/rs-2793579/v1/2ba5304e-41be-4b7c-9a20-8ce541fc2cef.pdf), is unaffected by ambient light, making it much more suitable for environmental use than our previous sensor (DFRobot’s Analog Turbidity sensor). This sensor is also contained in a smaller footprint, creates one less leak point in the faceplate, and is cheaper than the previous sensor, making it an all around upgrade to our previous version.
-
-
-![Turbidity](https://user-images.githubusercontent.com/55994278/68499653-92911200-020e-11ea-93e1-7fa27406e73d.png)
-
-
-Unfortunately, this turbidity sensor is sensitive to ambient light. This means that there is some ambiguity of what causes turbidity data to rise or fall, actual TSS or light hitting the sensor.
-To resolve this we designed 3d printed caps to cover the sensor in an attempt to reduce incoming ambient light.
+Through Smart Rock version 4, we were using (DFRobot's Analog Turbidity Sensor) as it was cost effective, easy to use, and gave reliable qualitative results in a controlled setting. Unfortunately, this turbidity sensor is sensitive to ambient light. This means that there is some ambiguity of what causes turbidity data to rise or fall, actual TSS or light hitting the sensor. This was a major issue for Smart Rock as its intended use is outside where light changes frequently.
+To remedy this we designed 3d printed caps to cover the sensor in an attempt to reduce incoming ambient light.
 
 ![Turbidity cap](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/1ceab77d-a1f5-4326-8f35-a9cca0772860)
 
 The full test can be viewed [here](https://github.com/OPEnSLab-OSU/SmartRock/blob/master/Documentation/Turidity%20Cap%20Test.pdf)
 
-In this test we observed marginal benefit from using the black turbidity cap, however it still had slightly more consistency so we will continue to use it. 
+In this test we observed marginal benefit from using the black turbidity cap, but we decided to look for a new way to measure turbidity moving forward.
 
 ![Turb Test](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/e228da4a-256d-4ce9-a22a-1bb09d8f1675)
 
+Luckily, we found a method, described in a research paper by [Theodore Langhorst](https://assets-eu.researchsquare.com/files/rs-2793579/v1/2ba5304e-41be-4b7c-9a20-8ce541fc2cef.pdf), that is unaffected by ambient light making it much more suitable for environmental use than our previous sensor. This sensor is also contained in a smaller footprint, creates one less leak point in the faceplate, and is cheaper than the previous sensor, making it an all around upgrade to our previous version.
 
+
+![Turbidity](https://user-images.githubusercontent.com/55994278/68499653-92911200-020e-11ea-93e1-7fa27406e73d.png)
 
 
 </details>
