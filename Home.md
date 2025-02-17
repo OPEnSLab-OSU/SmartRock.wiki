@@ -105,7 +105,15 @@ In this test we observed marginal benefit from using the black turbidity cap, bu
 
 ![Turb Test](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/e228da4a-256d-4ce9-a22a-1bb09d8f1675)
 
-Luckily, we found a method, described in a research paper by [Theodore Langhorst](https://assets-eu.researchsquare.com/files/rs-2793579/v1/2ba5304e-41be-4b7c-9a20-8ce541fc2cef.pdf), that is unaffected by ambient light making it much more suitable for environmental use than our previous sensor. This sensor is also contained in a smaller footprint, creates one less leak point in the faceplate, and is cheaper than the previous sensor, making it an all around upgrade to our previous version.
+Luckily, we found a method described in a research paper by [Theodore Langhorst](https://assets-eu.researchsquare.com/files/rs-2793579/v1/2ba5304e-41be-4b7c-9a20-8ce541fc2cef.pdf), that is unaffected by ambient light making it much more suitable for environmental use than our previous sensor. This sensor is also contained in a smaller footprint, creates one less leak point in the faceplate, and is cheaper than the previous sensor making it an all around upgrade to our previous version.
+
+From our lab tests with this sensor, we can retrieve accurate measurements of turbidity in NTU after calibrating each sensor upon assembly. For our initial smart rocks, we calibrated these sensors with turbidity standard solutions. An example of one of these calibrations is shown below.
+
+Insert normal calibration here
+
+This method of calibration is unsustainable however, as turbidity standard solutions are very expensive. Instead, we used these calibrated sensors to assign turbidity values in NTU to various concentrations of suspended bentonite clay mixed into clear water. This equation can now be used to calibrate all future sensors with the far cheaper bentonite clay. Below is our resulting calibration graph relating the concentration of bentonite clay (x-axis) to the measured NTU (y-axis). 
+
+insert NTU->bentonite calibration here
 
 </details>
 
