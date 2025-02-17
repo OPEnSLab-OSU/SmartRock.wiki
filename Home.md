@@ -40,17 +40,7 @@ The Smart Rock is a submersible sensor suite that monitors water pressure, tempe
 | Turbidity | JTU | In Testing | 3 |
 -->
 
-### Device Components Info
-
-<details>
-<summary>Adafruit Feather M0 Basic Proto</summary>
-
-General Description/how it works:
-	The Feather M0 Basic Proto is an Arduino-compatible microcontroller that runs on 3.3 volts. A 3.3 volt regulator allows for a 3.7 volt lithium polymer battery to be used. The feather has a 500mA peak current, has 20 GPIO pins, 10 analog inputs, and 1 analog output. These pins allow users to connect their sensors and motors to the controller to program readability and functions with Arduino.
-
-Smart Rock Use Validation:
-	The Feather M0 Basic Proto acts as the main microcontroller for Smart Rock. Integrated into the electronics stack, the feather gives inputs to sensors and other electronics and reads outputs. Sensors operate on the I2C interface and analog inputs. The Feather saves data to SD in a spreadsheet from the stream on Hypnos.
-</details>
+### Included Sensors
 
 <details>
 <summary>Pressure/Temperature Sensor</summary>
@@ -129,6 +119,18 @@ General Description/How it works:
 Smart Rock Use Validation:
 	Having an electrical conductivity measurement on the Smart Rock is cost effective and important to proving the capability of the sensor package. Electrical conductivity can be very good for assessing water quality on a chemical scale and measuring metrics such as pollution, purity, drinkability, and salinity. 
 </details>
+
+
+<details>
+<summary>Adafruit Feather M0 Basic Proto</summary>
+
+General Description/how it works:
+	The Feather M0 Basic Proto is an Arduino-compatible microcontroller that runs on 3.3 volts. A 3.3 volt regulator allows for a 3.7 volt lithium polymer battery to be used. The feather has a 500mA peak current, has 20 GPIO pins, 10 analog inputs, and 1 analog output. These pins allow users to connect their sensors and motors to the controller to program readability and functions with Arduino.
+
+Smart Rock Use Validation:
+	The Feather M0 Basic Proto acts as the main microcontroller for Smart Rock. Integrated into the electronics stack, the feather gives inputs to sensors and other electronics and reads outputs. Sensors operate on the I2C interface and analog inputs. The Feather saves data to SD in a spreadsheet from the stream on Hypnos.
+</details>
+
 
 <details>
 <summary>4-Pin Electrical Conductivity Breakout Board</summary>
