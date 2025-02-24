@@ -121,7 +121,7 @@ General Description/How it works:
 	The EC Breakout board is the baseboard of the Smart Rock. This breakout board ties all of the electronics together. It includes headers for the OPEnS Lab Hypnos and Adafruit Feather M0 to stack on, and four I2C ports for the other sensors. This board also hosts the signal processing for the Wenner-circuit EC sensor, which is sampled via the ADS1115 (our Analog to digital converter) to be sent to the Hypnos through the I2C bus. We have recently finished designing the newest version of this board to include a higher range, accuracy, and precision on the EC sensor, check it out [here!](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/PCB/4-pin_EC_Breakout) 
 Board layout shown below.
 
-![EC_Breakout](https://github.com/OPEnSLab-OSU/SmartRock/assets/103607529/41abf3ac-2b37-4b69-aa92-20705a953091)
+![ECv5](https://github.com/user-attachments/assets/381e5e5f-2a24-46cf-93d8-2e8d083989eb)
 
 The newly designed version 5 of our 4-pin EC breakout board has yielded promising initial results, with an increased range between 10 uS/cm and 12800 uS/cm! This new version also has much higher precision and accuracy, with reduced noise and variance due to the method of sampling the measured signals form the water. In previous versions, we have tried rectifying the AC signal at the input of the ADS1115 which can be inconsistent and cause other issues. In this version however, we are using a track and hold method for sampling the signal, giving us a more accurate value from the signal. Below are some images from our early calibrations with this new board.
 
