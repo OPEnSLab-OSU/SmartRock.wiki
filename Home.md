@@ -171,7 +171,7 @@ Luckily, we found a method described in a research paper by [Theodore Langhorst]
 
 From our lab tests with this sensor, we can retrieve accurate measurements of turbidity in NTU after calibrating each sensor upon assembly. For our initial smart rocks, we calibrated these sensors with turbidity standard solutions. An example of one of these calibrations is shown below.
 
-Insert normal calibration here
+![turb](https://github.com/user-attachments/assets/8c22c3e1-c9da-44c3-9898-397bb29d4204)
 
 This method of calibration is unsustainable however, as turbidity standard solutions are very expensive. Instead, we used these calibrated sensors to assign turbidity values in NTU to various concentrations of suspended bentonite clay mixed into clear water. This equation can now be used to calibrate all future sensors with the far cheaper bentonite clay. Below is our resulting calibration graph relating the concentration of bentonite clay (x-axis) to the measured NTU (y-axis). 
 
