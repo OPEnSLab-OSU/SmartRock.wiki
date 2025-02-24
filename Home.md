@@ -84,6 +84,7 @@ Smart Rock Use Validation:
 One of the most important indicators of water quality is the total particulate matter suspended in the water. We measure this characteristic by using infrared light to determine the water’s turbidity or “cloudiness”. In order to do this, we use a method of measuring the backscatter of infrared light that is emitted from a transmitter, and returned to an adjacent receiver. For this, we use [Adafruit's VCNL4010](https://www.adafruit.com/product/466) infrared proximity breakout board.
 
 insert VCNL4010 pic
+![VCNL4010]()
 
 This allows us to measure turbidity without seeing changes due to ambient light . Additionally, because the sensor is a one-point infrared sensor we don't need to cut a hole in the faceplate for it to sit in the water, and can instead measure the turbidity through the clear acrylic faceplate, reducing our possible leak points.
 
