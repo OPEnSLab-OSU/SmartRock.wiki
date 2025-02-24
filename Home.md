@@ -163,7 +163,7 @@ From our lab tests with this sensor, we can retrieve accurate measurements of tu
 
 This method of calibration is unsustainable however, as turbidity standard solutions are very expensive. Instead, we used these calibrated sensors to assign turbidity values in NTU to various concentrations of suspended bentonite clay mixed into clear water. This equation can now be used to calibrate all future sensors with the far cheaper bentonite clay. Below is our resulting calibration graph relating the concentration of bentonite clay (x-axis) to the measured NTU (y-axis). 
 
-insert NTU->bentonite calibration here
+![Bent](https://github.com/user-attachments/assets/d246efc0-c446-4ce9-8b91-0326fc28304a)
 
 </details>
 
