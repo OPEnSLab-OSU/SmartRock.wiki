@@ -118,7 +118,7 @@ The Hypnos board is an attachable precision I2C integrated real time clock and d
 <summary>4-Pin Electrical Conductivity Breakout Board</summary>
 
 General Description/How it works:
-	The EC Breakout board is the baseboard of the Smart Rock. This breakout board ties all of the electronics together. It includes headers for the OPEnS Lab Hypnos and Adafruit Feather M0 to stack on, and four I2C ports for the other sensors. This board also hosts the signal processing for the Wenner-circuit EC sensor, which is sampled via the ADS1115 (our Analog to digital converter) to be sent to the Hypnos through the I2C bus. We have recently finished designing the newest version of this board to include a higher range, accuracy, and precision on the EC sensor, check it out [here!](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/PCB/4-pin_EC_Breakout) 
+	The EC (Electrical Conductivity) Breakout board is the baseboard of the Smart Rock. This breakout board ties all of the electronics together. It includes headers for the Central Electronics System and four I2C ports for the peripheral sensors. This board also hosts the signal processing for the Wenner-circuit EC sensor, which is sampled via the ADS1115 (our Analog to digital converter) to be sent to the Hypnos through the I2C bus. We have recently finished designing the newest version of this board to include a higher range, accuracy, and precision on the EC sensor, check it out [here!](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/PCB/4-pin_EC_Breakout) 
 Board layout shown below.
 
 ![ECv5](https://github.com/user-attachments/assets/381e5e5f-2a24-46cf-93d8-2e8d083989eb)
@@ -182,9 +182,9 @@ insert NTU->bentonite calibration here
 <details>
 <summary>Adding Dissolved Oxygen to the Smart Rock!</summary>
 
-Now that we are arriving at a finalized state on the four main water characteristics we aimed to measure with the Smart Rock, it's time we tried exploring with some other crucial sensors. To start off, we are experimenting with a new I2C dissolved oxygen sensor that uses a semi-permeable membrane to separate the gasses from the surrounding water and measure oxygen concentration. This method can also be used to measure other important gasses, but oxygen will be the starting point for the Smart Rock.
+Now that we are arriving at a finalized state on the four main water characteristics we aimed to measure with the Smart Rock, it's time we tried exploring with some other crucial sensors. To start off, we are experimenting with an [I2C oxygen sensor](https://wiki.dfrobot.com/Gravity_I2C_Oxygen_Sensor_SKU_SEN0322#target_8) from DFRobot that uses a semi-permeable membrane to separate the gasses from the surrounding water to measure dissolved oxygen. This method can also be used to measure other important gasses, but oxygen will be the starting point for the Smart Rock.
 
-inset pic of DO sensor on faceplate
+![oxygen](https://github.com/user-attachments/assets/99742cf4-c459-49aa-8a1a-b28296281aed)
 
 One of the biggest roadblocks we are working to move past is the physical space limitation of the Smart Rock faceplate. With the current sensor layout, it is difficult to find a way to make the D.O. sensor fit, but we are looking into ways we can allocate more space for it.
 
