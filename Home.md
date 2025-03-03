@@ -105,7 +105,6 @@ This allows us to measure turbidity without seeing changes due to ambient light 
 <details>
 <summary>4-Pin Electrical Conductivity Breakout Board</summary>
 
-General Description/How it works:
 	The EC (Electrical Conductivity) Breakout board is the baseboard of the Smart Rock. This breakout board ties all of the electronics together. It includes headers for the Central Electronics System and four I2C ports for the peripheral sensors. This board also hosts the signal processing for the Wenner-circuit EC sensor, which is sampled via the ADS1115 (our Analog to digital converter) to be sent to the Hypnos through the I2C bus. We have recently finished designing the newest version of this board to include a higher range, accuracy, and precision on the EC sensor, check it out [here!](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/PCB/4-pin_EC_Breakout) 
 Board layout shown below.
 
