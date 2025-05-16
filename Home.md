@@ -127,7 +127,8 @@ _*Note this image is just the PVC enclosure._
 
 The **internal structure** is made up of an acrylic platform that slides into the PVC enclosure. The electronics are then mounted this acrylic structure and slid into the case. Using the acrylic structure makes it easy to remove/access the electronics and holds everything in place. The electronics stack up on the slide allowing for a compact design.
 
-![SmartRock_AcrylicStructure](https://github.com/OPEnSLab-OSU/SmartRock/assets/75811760/00c9e066-76bb-406b-9a49-ebbcdb9f72e8)
+![image](https://github.com/user-attachments/assets/f78033fb-d5b8-4cdb-bba0-c40d1d60665c)
+
 _*Note that the image above does not include electronics._
 
 ## What's New?
