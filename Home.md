@@ -177,6 +177,11 @@ One of the biggest roadblocks we are working to move past is the physical space 
 
 <details>
 <summary> Better EC board mounting system! </summary>
+
+Previously, we used a stack of 3mm bolts and nuts to mount the EC board, Hypnos board, and feather. This was fiddly to assemble, expecially with the small hardware used, and needed to be carefully torqued evenly. We implemented heat set brass nuts - so a single 3mm bolt per corner is all that is needed. We didn't even need to modify the acrylic! 
+![bare heatset](https://github.com/user-attachments/assets/4cca4bdc-6bd8-4157-8502-fd75a0fc44d9)
+![heatset with bolts](https://github.com/user-attachments/assets/780c8f5b-0744-4da6-9b60-3fe51bd99d64)
+
 </details>
 
 ## Objectives
