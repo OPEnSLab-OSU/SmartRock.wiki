@@ -200,6 +200,7 @@ Our updated system uses one u-bolt that mounts a Smartrock to a length of pipe. 
 **Insert picture of new system here.**
 
 </details>
+
 ## Objectives
 
 *  Low cost
