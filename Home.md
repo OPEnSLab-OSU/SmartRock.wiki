@@ -197,7 +197,7 @@ To deploy a Smartrock in a creek, the first step is to drive a length of rebar i
 
 Our updated system uses one u-bolt that mounts a Smartrock to a length of pipe. This is assembled in the lab or next to the creek. The pipe is then slid over the rebar, and two lock nuts are simply tightened. This system is much stronger and is much easier to deploy in unpleasant conditions. Additionally, it reduces manufacturing steps and eliminates the need for a Bridgeport style mill.
 
-**Insert picture of new system here.
+**Insert picture of new system here.**
 
 </details>
 ## Objectives
