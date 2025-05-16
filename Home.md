@@ -23,8 +23,6 @@ Currently, small streams are often ignored in hydrological modeling by entities 
 Smart Rock aims to create a low-cost device to monitor remote streams through the ideals and goals of citizen science. The device could be used as a learning tool for students, teachers, and other citizen scientists. Deploying Smart Rock in streams will allow for more accurate data collection of small and seasonal streams.
 
 ## Description
-
-![Cover](https://github.com/OPEnSLab-OSU/SmartRock/assets/75811760/44862c22-42df-4285-9be3-02c0eeebf438)
 ![opened SR](https://github.com/user-attachments/assets/d4c5ff5e-d12c-4ed4-8117-dbb610dd4d03)
 
 The Smart Rock is a submersible sensor suite that monitors water pressure, temperature, turbidity, and electrical conductivity of streams over time. 
