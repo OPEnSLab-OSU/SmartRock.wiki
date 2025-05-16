@@ -175,6 +175,10 @@ One of the biggest roadblocks we are working to move past is the physical space 
 
 </details>
 
+<details>
+<summary> Better EC board mounting system! </summary>
+</details>
+
 ## Objectives
 
 *  Low cost
