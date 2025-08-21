@@ -4,11 +4,11 @@
 
 Project Leads: **Chris Milford**
 
-Project Members: **Bryce Truong**, **Tyler Slaght**, **Sophia Worley**, **Max Emrich**
+Project Members: **Bryce Truong**, **Tyler Slaght**, **Max Emrich**
 
 Past team members **Annika Sundstorm**, **Brenda Fasse**, **Colin Hale-Brown**
 
-Interested in the project? Email us at: milfordc@oregonstate.edu, truonbry@oregonstate.edu
+Interested in the project? Email us at: slaghtt@oregonstate.edu, truonbry@oregonstate.edu
 
 <!--**We are taking pre-orders for the V3 Smart Rock at the form [HERE](https://forms.gle/heTsUhmxyKFWzNU9A).**-->
 <!--
