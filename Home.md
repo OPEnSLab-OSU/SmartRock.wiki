@@ -6,7 +6,7 @@ Project Leads: **Tyler Slaght**
 
 Project Members: **Chris Milford**, **Owen Schwab**, **Max Emrich**
 
-Past team members **Annika Sundstorm**, **Brenda Fasse**, **Colin Hale-Brown**
+Past team members **Bryce Truong**, **Annika Sundstorm**, **Brenda Fasse**, **Colin Hale-Brown**
 
 Interested in the project? Email us at: slaghtt@oregonstate.edu, truonbry@oregonstate.edu
 
