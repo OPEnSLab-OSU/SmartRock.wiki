@@ -18,7 +18,7 @@ Monday September 20 - Wednesday September 22, 9:00 am PT  - 12:00 pm PT. [**Regi
 _To return to the OPEnS Lab wiki click [HERE](https://github.com/OPEnSLab-OSU/SmartRock)._
 
 ## Overview
-Currently, small streams are often ignored in hydrological modeling by entities that generate public data of water resources. This is primarily due to the high cost of stream surveying equipment typically only available to large organizations that can afford them. This is an issue because the water quality, habitability, and flow of large streams are significantly impacted by the many small streams flowing into them. With these data many things become possible including tracing sources of pollution, observing animal behavior, and identifying weather events.
+Small streams are often ignored in hydrological modeling by entities that generate public data of water resources. This is primarily due to the high cost of stream surveying equipment typically only available to large organizations that can afford them. This is an issue because the water quality, habitability, and flow of large streams are significantly impacted by the many small streams flowing into them. With these data many things become possible including tracing sources of pollution, observing animal behavior, and identifying weather events.
 
 Smart Rock aims to create a low-cost device to monitor remote streams through the ideals and goals of citizen science. The device could be used as a learning tool for students, teachers, and other citizen scientists. Deploying Smart Rock in streams will allow for more accurate data collection of small and seasonal streams.
 
