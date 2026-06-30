@@ -2,9 +2,9 @@
     <img src="https://user-images.githubusercontent.com/22950096/106803380-03dd9180-6619-11eb-9fe8-4dbe40daf72f.png" alt="logo" height="150"></a>
 <p>
 
-Project Leads: **Chris Milford**
+Project Leads: **Tyler Slaght**
 
-Project Members: **Bryce Truong**, **Tyler Slaght**, **Max Emrich**
+Project Members: **Chris Milford**, **Owen Schwab**, **Max Emrich**
 
 Past team members **Annika Sundstorm**, **Brenda Fasse**, **Colin Hale-Brown**
 
