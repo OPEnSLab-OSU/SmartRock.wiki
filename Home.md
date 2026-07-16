@@ -4,7 +4,7 @@
 
 Project Leads: **Tyler Slaght**
 
-Project Members: **Chris Milford**, **Owen Schwab**, **Max Emrich**
+Project Members: **Chris Milford**, **Owen Schwab**, **Max Emrich**, **Virginia Morgan**
 
 Past team members **Bryce Truong**, **Annika Sundstorm**, **Brenda Fasse**, **Colin Hale-Brown**
 
