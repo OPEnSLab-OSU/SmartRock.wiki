@@ -110,7 +110,7 @@ Board layout shown below.
 
 The newly designed version 5 of our 4-pin EC breakout board has yielded promising initial results, with an increased range between 10 uS/cm and 12800 uS/cm! This new version also has much higher precision and accuracy, with reduced noise and variance due to the method of sampling the measured signals form the water. In previous versions, we have tried rectifying the AC signal at the input of the ADS1115 which can be inconsistent and cause other issues. In this version however, we are using a track and hold method for sampling the signal, giving us a more accurate value from the signal. Below are some images from our early calibrations with this new board.
 
-![EC](https://github.com/user-attachments/assets/67fd26b3-31dc-4663-9937-69c8976b8fd6)
+<img width="725" height="400" alt="SR12 Calibration" src="https://github.com/user-attachments/assets/462def0b-4fea-4f67-881a-c245da742310" />
 
 For more information on the version 5 of the 4-pin EC breakout board, check out Paul Gasper's paper.
 
