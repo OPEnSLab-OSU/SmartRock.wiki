@@ -12,12 +12,6 @@ Interested in the project? Email us at: slaghtt@oregonstate.edu
 
 
 ## Overview
-Small streams are often ignored in hydrological modeling by entities that generate public data of water resources. This is primarily due to the high cost of stream surveying equipment typically only available to large organizations that can afford them. This is an issue because the water quality, habitability, and flow of large streams are significantly impacted by the many small streams flowing into them. With these data many things become possible including tracing sources of pollution, observing ecosystem behavior, and identifying weather events.
-
-Smart Rock aims to create a low-cost device to monitor remote streams through the ideals and goals of citizen science. The device could be used as a learning tool for students, teachers, and other citizen scientists. Deploying Smart Rock in streams will allow for more accurate data collection of small and seasonal streams.
-
-## Description
-![opened SR](https://github.com/user-attachments/assets/d4c5ff5e-d12c-4ed4-8117-dbb610dd4d03)
 
 Current water quality monitoring systems are expensive, time consuming to implement, and require consistent skilled labor to maintain. These qualities restrict their use and limit the geographical resolution of data. Our goal with Smart Rock is to alleviate these issues with an open source, low cost, and technically accessible sensor suite. The intended result of this work allows data to be collected throughout a watershed; even in varied and/or harsh conditions to improve system wide watershed knowledge.
 Smart Rock records temperature, pressure (water depth), turbidity, electrical conductivity, and dissolved oxygen of waterways. The sensor can take data on one charge for ~12 months with a data frequency of 15 minutes – although the frequency can be modified, affecting battery life. 
