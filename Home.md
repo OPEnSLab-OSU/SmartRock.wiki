@@ -8,14 +8,8 @@ Project Members: **Chris Milford**, **Owen Schwab**, **Max Emrich**, **Virginia 
 
 Past team members **Bryce Truong**, **Annika Sundstorm**, **Brenda Fasse**, **Colin Hale-Brown**
 
-Interested in the project? Email us at: slaghtt@oregonstate.edu, truonbry@oregonstate.edu
+Interested in the project? Email us at: slaghtt@oregonstate.edu
 
-<!--**We are taking pre-orders for the V3 Smart Rock at the form [HERE](https://forms.gle/heTsUhmxyKFWzNU9A).**-->
-<!--
-**Smart Rock Virtual Workshop with CUAHSI**: [Open Hydrological Sensor Technologies: DIY Stream Sensor Networks](https://www.cuahsi.org/education/training/training-and-workshops/open-hydrological-sensor-technologies-diy-stream-sensor-networks):
-Monday September 20 - Wednesday September 22, 9:00 am PT  - 12:00 pm PT. [**Register**](https://web.cvent.com/event/a9b4330e-efd9-4988-a294-09152a079004/summary) by August 30 at 11:59 PM ET.
--->
-_To return to the OPEnS Lab wiki click [HERE](https://github.com/OPEnSLab-OSU/SmartRock)._
 
 ## Overview
 Small streams are often ignored in hydrological modeling by entities that generate public data of water resources. This is primarily due to the high cost of stream surveying equipment typically only available to large organizations that can afford them. This is an issue because the water quality, habitability, and flow of large streams are significantly impacted by the many small streams flowing into them. With these data many things become possible including tracing sources of pollution, observing ecosystem behavior, and identifying weather events.
@@ -25,13 +19,19 @@ Smart Rock aims to create a low-cost device to monitor remote streams through th
 ## Description
 ![opened SR](https://github.com/user-attachments/assets/d4c5ff5e-d12c-4ed4-8117-dbb610dd4d03)
 
-The Smart Rock is a submersible sensor suite that monitors water pressure, temperature, turbidity, and electrical conductivity of streams over time. 
- This sensor package is designed with followable open source build guides and documentation so you can build your own with the proper equipment.<!-- Current capabilities of Smart Rock sensors are depth measurement with accuracy within 0.13 mbar resolution as compared to an out of water pressure sensor, temperature accuracy of fewer than 0.01°C, turbidity measured in JTU, and a salinity measurement that increases accuracy to less than 5 parts per million. Battery life for Smart Rock is up to 3 months with low power sleep, a function that limits power usage from the device when dormant. This can be extended by taking data less often than once every 20 minutes.--> The current version of the Smart Rock costs ~$300 in components, and requires the following tools to assemble from scratch: Laser cutter, fume hood, bandsaw, and a soldering iron. It is also helpful to have a heat gun for solder rework and removing bubbles from epoxy while it cures. 
+Current water quality monitoring systems are expensive, time consuming to implement, and require consistent skilled labor to maintain. These qualities restrict their use and limit the geographical resolution of data. Our goal with Smart Rock is to alleviate these issues with an open source, low cost, and technically accessible sensor suite. The intended result of this work allows data to be collected throughout a watershed; even in varied and/or harsh conditions to improve system wide watershed knowledge.
+Smart Rock records temperature, pressure (water depth), turbidity, electrical conductivity, and dissolved oxygen of waterways. The sensor can take data on one charge for ~12 months with a data frequency of 15 minutes – although the frequency can be modified, affecting battery life. 
+Smart Rock pulls together industry trusted sensors with new designs optimized for accuracy, electrical efficiency and ease of use. Most notable among the sensors are the DF robot atmospheric oxygen sensor and the OPEnS in-house electrical conductivity sensor. The use of the atmospheric oxygen sensor is unique to Smart Rock. It is protected from moisture with a silicone gas permeable layer, which allows the use of a much less expensive sensor resistant to fouling. The 4-wire high-frequency Wenner array electrical conductivity sensor has been proven to output consistent calibrated data also resilient to fouling. 
+Improvements have been made in the past year to many subsystems based off in-lab and external feedback. The most visible change is the overhauled structure of Smart Rock; done to make its assembly, deployment, and recovery as intuitive as possible. Long term dissolved oxygen testing and electrical conductivity accuracy have produced consistent results. Remaining steps for Smart Rock v.4 consists of tuning minor design elements and final documentation.
+
+
+This sensor package is designed with followable open source build guides and documentation so you can build your own with the proper equipment.
+
 
 <!--
 | Specification  | Metric | Value| SR Version | Date |
 | ------------- | ------------- | ------------- | ------------- | -------------
-| Battery life	| Months  | In Testing | 3 |
+| Battery life	| Months  | In Testing | 12 |
 | Electrical conductivity | µs | In Testing | 3 |
 | MS5803 Pressure | mbar | In Testing | 3 |
 | MS5803 Temperature | °C | In Testing | 3 | 
