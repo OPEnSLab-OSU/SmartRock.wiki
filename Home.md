@@ -2,35 +2,37 @@
     <img src="https://user-images.githubusercontent.com/22950096/106803380-03dd9180-6619-11eb-9fe8-4dbe40daf72f.png" alt="logo" height="150"></a>
 <p>
 
-Project Leads: **Tyler Slaght**
+Project Lead: **Tyler Slaght**
 
-Project Members: **Chris Milford**, **Owen Schwab**, **Max Emrich**, **Virginia Morgan**
+Project Members;  **Owen Schwab**, **Max Emrich**, **Derek Suomela**, **Olivia Hockley-Rodes**
 
-Past team members **Bryce Truong**, **Annika Sundstorm**, **Brenda Fasse**, **Colin Hale-Brown**
+Past Team Members **Chris Milford** **Bryce Truong**, **Annika Sundstorm**, **Brenda Fasse**, **Colin Hale-Brown**
 
 Interested in the project? Email us at: slaghtt@oregonstate.edu
 
 
 ## Overview
 
-Current water quality monitoring systems are expensive, time consuming to implement, and require consistent skilled labor to maintain. These qualities restrict their use and limit the geographical resolution of data. Our goal with Smart Rock is to alleviate these issues with an open source, low cost, and technically accessible sensor suite. The intended result of this work allows data to be collected throughout a watershed; even in varied and/or harsh conditions to improve system wide watershed knowledge.
-Smart Rock records temperature, pressure (water depth), turbidity, electrical conductivity, and dissolved oxygen of waterways. The sensor can take data on one charge for ~12 months with a data frequency of 15 minutes – although the frequency can be modified, affecting battery life. 
+Current water quality monitoring systems are expensive, time consuming to implement, and require consistent skilled labor to maintain. These qualities restrict their use and limit the geographical resolution of data. Our goal with SmartRock is to alleviate these issues with an open source, low cost, and technically accessible sensor suite. The intended result of this work allows data to be collected throughout a watershed; even in varied and/or harsh conditions to improve system wide watershed knowledge.
+
+SmartRock records temperature, pressure (water depth), turbidity, electrical conductivity, and dissolved oxygen of waterways. The sensor can take data on one charge for ~12 months with a data frequency of 15 minutes – although the frequency can be modified, affecting battery life. 
 Smart Rock pulls together industry trusted sensors with new designs optimized for accuracy, electrical efficiency and ease of use. Most notable among the sensors are the DF robot atmospheric oxygen sensor and the OPEnS in-house electrical conductivity sensor. The use of the atmospheric oxygen sensor is unique to Smart Rock. It is protected from moisture with a silicone gas permeable layer, which allows the use of a much less expensive sensor resistant to fouling. The 4-wire high-frequency Wenner array electrical conductivity sensor has been proven to output consistent calibrated data also resilient to fouling. 
-Improvements have been made in the past year to many subsystems based off in-lab and external feedback. The most visible change is the overhauled structure of Smart Rock; done to make its assembly, deployment, and recovery as intuitive as possible. Long term dissolved oxygen testing and electrical conductivity accuracy have produced consistent results. Remaining steps for Smart Rock v.4 consists of tuning minor design elements and final documentation.
+Improvements have been made in the past year to many subsystems based off in-lab and external feedback. The most visible change is the overhauled structure of SmartRock; done to make its assembly, deployment, and recovery as intuitive as possible. Long term dissolved oxygen testing and electrical conductivity accuracy have produced consistent results. Remaining steps for Smart Rock v.4 consists of tuning minor design elements and final documentation.
+
+Additionally, the SmartRock github includes a comprehensive build/use guide, which carefully lays out the build process indended to be accessible with minimal equipment/experience.
 
 
-This sensor package is designed with followable open source build guides and documentation so you can build your own with the proper equipment.
 
-
-<!--
-| Specification  | Metric | Value| SR Version | Date |
+Measurement | Component | Range | Error | Data Sheet
 | ------------- | ------------- | ------------- | ------------- | -------------
-| Battery life	| Months  | In Testing | 12 |
-| Electrical conductivity | µs | In Testing | 3 |
-| MS5803 Pressure | mbar | In Testing | 3 |
-| MS5803 Temperature | °C | In Testing | 3 | 
-| Turbidity | JTU | In Testing | 3 |
--->
+| Battery life	|   | 8-12 months |  |
+| Electrical Conductivity | EC Sense | $0 \frac{\mu S}{cm} \text{ to } 200000 \frac{\mu S}{cm}$ | In testing | EC paper link
+| Pressure -> Depth | ms5803 | 0m to 4.5m | $\pm 1.5cm$ | [Datasheet](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Documentation/SR%204.5%20Datasheets)
+| Temperature | ms5803 | -40 to +85 °C | $\pm 0.8$°C | [Datasheet](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Documentation/SR%204.5%20Datasheets)
+| Turbidity | VNCL 4030 | 0 NTU - 1250 NTU | In Testing | [Datasheet](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Documentation/SR%204.5%20Datasheets)
+| Ambient light | VNCL 4030 | 0 NTU - 1250 NTU | 0 lx to 16383 lx | [Datasheet](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Documentation/SR%204.5%20Datasheets)
+| Dissolved Oxygen | ME2-O2-Φ20 | 0-25% Vol| In Testing | [Datasheet](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Documentation/SR%204.5%20Datasheets)
+
 
 ### Included Sensors
 
