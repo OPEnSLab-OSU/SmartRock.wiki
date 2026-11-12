@@ -25,7 +25,6 @@ Additionally, the SmartRock github includes a comprehensive build/use guide, whi
 
 Measurement | Component | Range | Error | Data Sheet
 | ------------- | ------------- | ------------- | ------------- | -------------
-| Battery life	|   | 8-12 months |  |
 | Electrical Conductivity | EC Sense | $0 \frac{\mu S}{cm} \text{ to } 200000 \frac{\mu S}{cm}$ | In testing | EC paper link
 | Pressure -> Depth | ms5803 | 0m to 4.5m | $\pm 1.5cm$ | [Datasheet](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Documentation/SR%204.5%20Datasheets)
 | Temperature | ms5803 | -40 to +85 °C | $\pm 0.8$°C | [Datasheet](https://github.com/OPEnSLab-OSU/SmartRock/tree/master/Documentation/SR%204.5%20Datasheets)
